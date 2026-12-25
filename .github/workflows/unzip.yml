@@ -1,0 +1,33 @@
+name: unzip-site
+on:
+  push:
+    paths:
+      - 'radar-badr-public.zip'
+      - '.github/workflows/unzip.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract site to repo root
+        run: |
+          rm -rf /tmp/site && mkdir -p /tmp/site
+          unzip -o radar-badr-public.zip -d /tmp/site
+          if [ ! -f /tmp/site/index.html ]; then
+            f=$(find /tmp/site -name index.html | head -n 1)
+            d=$(dirname "$f")
+            cp -a "$d"/. /tmp/site/
+          fi
+          cp -a /tmp/site/. .
+          rm -rf dist
+          ls -la
+      - name: Commit extracted files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet || git commit -m 'Extract radar-badr site files'
+          git push
