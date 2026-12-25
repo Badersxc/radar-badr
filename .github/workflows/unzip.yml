@@ -20,21 +20,23 @@ jobs:
             d=$(dirname "$f")
             cp -a "$d"/. /tmp/site/
           fi
-          rm -rf assets codes faq guides offers stores 404.html _headers index.html robots.txt sitemap.xml
+          rm -rf assets codes faq guides offers store stores today 404.html _headers index.html offline.html manifest.webmanifest sw.js robots.txt sitemap.xml
           cp -a /tmp/site/. .
           rm -rf dist radar-badr-public radar-badr-public.zip
           grep -rl 'https://radar-badr.pages.dev' --exclude-dir=.git --exclude-dir=.github . | xargs -r sed -i 's|https://radar-badr.pages.dev|https://badersxc.github.io/radar-badr|g'
           python3 - <<'PY'
           import os, re
-          exts = ('.html', '.js', '.css', '.json', '.webmanifest', '.xml', '.txt')
-          pat = re.compile(r"(?<=[\"'\(])/(?!/|radar-badr/)")
+          exts = ('.html', '.css', '.json', '.webmanifest', '.xml', '.txt')
+          pat = re.compile(r"(?<=[\"'\(])/(?!radar-badr/)(?=[A-Za-z0-9_-])")
+          root_pat = re.compile(r"(?<=[\"'])/(?=[\"'])")
           for root, dirs, files in os.walk('.'):
               dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
               for fn in files:
                   if fn.endswith(exts):
                       p = os.path.join(root, fn)
                       s = open(p, encoding='utf-8', errors='ignore').read()
-                      n = pat.sub('/radar-badr/', s)
+                      n = root_pat.sub('/radar-badr/', s)
+                      n = pat.sub('/radar-badr/', n)
                       if n != s:
                           open(p, 'w', encoding='utf-8').write(n)
           PY
