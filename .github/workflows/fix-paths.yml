@@ -1,0 +1,38 @@
+name: fix-paths
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-paths.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prefix absolute paths with /radar-badr
+        run: |
+          python3 - <<'PY'
+          import os, re
+          pat = re.compile(r'(?<=["\'\(])/(?!/|radar-badr/)')
+          for root, dirs, files in os.walk('.'):
+              if '.git' in root or '.github' in root:
+                  continue
+              dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
+              for fn in files:
+                  if fn.rsplit('.',1)[-1].lower() in ('html','css','js'):
+                      p = os.path.join(root, fn)
+                      s = open(p, encoding='utf-8', errors='ignore').read()
+                      t = pat.sub('/radar-badr/', s)
+                      if t != s:
+                          open(p, 'w', encoding='utf-8').write(t)
+                          print('fixed', p)
+          PY
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet || git commit -m 'Prefix absolute paths for GitHub Pages subpath'
+          git push
