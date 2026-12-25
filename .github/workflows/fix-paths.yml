@@ -17,6 +17,7 @@ jobs:
           import os, re
           pat = re.compile(r"(?<=[\"'\(])/(?!radar-badr/)(?=[A-Za-z0-9_-])")
           root_pat = re.compile(r"(?<=[\"'])/(?=[\"'])")
+          arabic_pat = re.compile(r'/radar-badr/(?=[^\x00-\x7F])')
           repairs = [
               ('"/radar-badr/>', '"/>'),
               ("'/radar-badr/>", "'/ >".replace(' ', '')),
@@ -35,6 +36,7 @@ jobs:
                       t = s
                       for old, new in repairs:
                           t = t.replace(old, new)
+                      t = arabic_pat.sub('/', t)
                       if ext in ('html', 'css', 'webmanifest'):
                           t = root_pat.sub('/radar-badr/', t)
                           t = pat.sub('/radar-badr/', t)
