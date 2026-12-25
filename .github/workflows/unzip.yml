@@ -3,7 +3,6 @@ on:
   push:
     paths:
       - 'radar-badr-public.zip'
-      - '.github/workflows/unzip.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Extract site to repo root
+      - name: Extract site to repo root and fix SEO URLs and paths
         run: |
           rm -rf /tmp/site && mkdir -p /tmp/site
           unzip -o radar-badr-public.zip -d /tmp/site
@@ -22,12 +21,27 @@ jobs:
             cp -a "$d"/. /tmp/site/
           fi
           cp -a /tmp/site/. .
-          rm -rf dist
+          rm -rf dist radar-badr-public radar-badr-public.zip
+          grep -rl 'https://radar-badr.pages.dev' --exclude-dir=.git --exclude-dir=.github . | xargs -r sed -i 's|https://radar-badr.pages.dev|https://badersxc.github.io/radar-badr|g'
+          python3 - <<'PY'
+          import os, re
+          exts = ('.html', '.js', '.css', '.json', '.webmanifest')
+          pat = re.compile(r"(?<=[\"'\(])/(?!/|radar-badr/)")
+          for root, dirs, files in os.walk('.'):
+              dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
+              for fn in files:
+                  if fn.endswith(exts):
+                      p = os.path.join(root, fn)
+                      s = open(p, encoding='utf-8', errors='ignore').read()
+                      n = pat.sub('/radar-badr/', s)
+                      if n != s:
+                          open(p, 'w', encoding='utf-8').write(n)
+          PY
           ls -la
       - name: Commit extracted files
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
-          git diff --cached --quiet || git commit -m 'Extract radar-badr site files'
+          git diff --cached --quiet || git commit -m 'Update site with correct SEO URLs and /radar-badr/ paths'
           git push
