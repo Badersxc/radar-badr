@@ -1,4 +1,0 @@
-document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.dataset.copy);b.textContent='تم النسخ ✓';setTimeout(()=>b.textContent='انسخ الكود',2000)});
-const q=document.getElementById('q');if(q){const cards=[...document.querySelectorAll('.card[data-cat]')];let cat='الكل';
-function filt(){const t=q.value.trim();let n=0;cards.forEach(c=>{const ok=(cat==='الكل'||c.dataset.cat===cat)&&c.textContent.includes(t);c.style.display=ok?'':'none';if(ok)n++});document.getElementById('count').textContent=n+' عرضًا'}
-q.oninput=filt;document.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));ch.classList.add('on');cat=ch.dataset.cat;filt()});filt()}
