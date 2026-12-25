@@ -1,0 +1,118 @@
+name: فحص روابط الموقع الحي يوميًا
+
+on:
+  schedule:
+    # 03:17 UTC = 06:17 بتوقيت الرياض
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: daily-link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: فحص روابط الموقع الحي
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: فحص السايت ماب وروابط الصفحات الحية
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import re, sys, time
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          from html.parser import HTMLParser
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import urldefrag, urljoin, urlparse
+          from urllib.request import Request, urlopen
+          import xml.etree.ElementTree as ET
+          BASE="https://badersxc.github.io/radar-badr/"
+          UA={"User-Agent":"Mozilla/5.0 (compatible; radar-badr-link-check/1.0; +https://badersxc.github.io/radar-badr/)"}
+          def fetch(url, method="GET"):
+              last=None
+              for attempt in range(3):
+                  try:
+                      req=Request(url, headers=UA, method=method)
+                      with urlopen(req, timeout=20) as r:
+                          body=r.read() if method=="GET" else b""
+                          return r.status, body, r.geturl()
+                  except HTTPError as e:
+                      if e.code in (429,500,502,503,504) and attempt<2:
+                          time.sleep(2*(attempt+1)); continue
+                      return e.code, b"", url
+                  except Exception as e:
+                      last=e
+                      if attempt<2: time.sleep(2*(attempt+1))
+              return None, str(last).encode(), url
+          class Links(HTMLParser):
+              def __init__(self): super().__init__(); self.urls=[]
+              def handle_starttag(self, tag, attrs):
+                  d=dict(attrs)
+                  for key in ("href","src"):
+                      if d.get(key): self.urls.append(d[key].strip())
+          errors=[]; warnings=[]
+          status, body, _=fetch(BASE+"sitemap.xml")
+          if status!=200:
+              print(f"::error::تعذر جلب السايت ماب الحي: HTTP {status}"); sys.exit(1)
+          root=ET.fromstring(body)
+          ns={"sm":"http://www.sitemaps.org/schemas/sitemap/0.9"}
+          pages=[e.text.strip() for e in root.findall(".//sm:loc", ns) if e.text]
+          if not pages: print("::error::السايت ماب الحي فارغ"); sys.exit(1)
+          targets={BASE+"sitemap.xml":"sitemap", BASE+"robots.txt":"robots"}
+          for page in pages: targets[page]="sitemap"
+          for page in pages:
+              status, body, final=fetch(page)
+              if status!=200:
+                  errors.append(f"صفحة من السايت ماب لا تعمل: {page} -> HTTP {status}"); continue
+              parser=Links(); parser.feed(body.decode("utf-8", errors="replace"))
+              for raw in parser.urls:
+                  if raw.startswith(("#","mailto:","tel:","javascript:","data:")): continue
+                  url=urldefrag(urljoin(final, raw))[0]
+                  if urlparse(url).scheme in ("http","https"): targets.setdefault(url, page)
+          def is_internal(url):
+              p=urlparse(url); return p.netloc=="badersxc.github.io" and p.path.startswith("/radar-badr")
+          def check(item):
+              url, source=item
+              status, _, _=fetch(url, "HEAD")
+              if status in (403,405,501):
+                  gstatus, _, _=fetch(url, "GET")
+                  if gstatus is not None: status=gstatus
+              return url, source, status
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              futures=[pool.submit(check, item) for item in sorted(targets.items())]
+              for fut in as_completed(futures):
+                  url, source, status=fut.result()
+                  if status is not None and status<400: continue
+                  msg=f"{url} -> HTTP {status} (مصدره: {source})"
+                  if is_internal(url): errors.append("رابط داخلي مكسور: "+msg)
+                  elif status in (404,410): errors.append("رابط خارجي مكسور: "+msg)
+                  else: warnings.append("رابط خارجي لم يتم التحقق منه نهائيًا (قد يكون حماية ضد الروبوتات): "+msg)
+          print(f"صفحات السايت ماب: {len(pages)} | روابط فريدة مفحوصة: {len(targets)}")
+          for w in warnings: print(f"::warning::{w}")
+          for e in errors: print(f"::error::{e}")
+          if errors:
+              print(f"فشل فحص الروابط: {len(errors)} خطأ"); sys.exit(1)
+          print("نجح فحص روابط الموقع الحي")
+          PY
+  notify-failure:
+    name: تنبيه بالفشل
+    needs: check
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: إنشاء Issue تنبيه عند الفشل
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          title="تنبيه: فشل فحص روابط الموقع الحي اليومي"
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$title in:title" --json number --jq '.[0].number // empty')
+          body="فشل فحص روابط الموقع الحي في GitHub Actions. رابط التشغيل: $RUN_URL الفرع/الالتزام: $GITHUB_REF / $GITHUB_SHA"
+          if [ -n "$existing" ]; then gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"; else gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body"; fi
