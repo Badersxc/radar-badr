@@ -1,6 +1,7 @@
-document.querySelectorAll('[data-copy]').forEach(b=>{const label=b.textContent;b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy)}catch(e){const t=document.createElement('textarea');t.value=b.dataset.copy;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}b.textContent='تم النسخ ✓ الصقه عند الدفع';b.classList.add('copied');setTimeout(()=>{b.textContent=label;b.classList.remove('copied')},2400)}});const q=document.getElementById('q');
+document.querySelectorAll('[data-copy]').forEach(b=>{const label=b.textContent;b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy)}catch(e){const t=document.createElement('textarea');t.value=b.dataset.copy;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}b.textContent='تم النسخ ✓ الصقه عند الدفع';b.classList.add('copied');setTimeout(()=>{b.textContent=label;b.classList.remove('copied')},2400)}});
+const q=document.getElementById('q');
 if(q){const cards=[...document.querySelectorAll('.card[data-cat]')];let cat='الكل';
-const norm=s=>s.replace(/[ً-ٰٟ]/g,'').replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase();
+const norm=s=>s.replace(/radar-badr/[ً-ٰٟ]/g,'').replace(/radar-badr/[إأآ]/g,'ا').replace(/radar-badr/ة/g,'ه').replace(/radar-badr/ى/g,'ي').toLowerCase();
 let empty=document.querySelector('.empty');
 if(!empty){empty=document.createElement('p');empty.className='empty';empty.textContent='لا توجد عروض مطابقة — جرّب كلمة أخرى أو تصنيفًا مختلفًا.';empty.hidden=true;cards[0]?.parentNode.after(empty)}
 function filt(){const t=norm(q.value.trim());let n=0;cards.forEach(c=>{const ok=(cat==='الكل'||c.dataset.cat===cat)&&norm(c.textContent).includes(t);c.style.display=ok?'':'none';if(ok)n++});
@@ -13,11 +14,11 @@ filt()}
 const path=location.pathname;
 document.querySelectorAll('.bottom-nav a').forEach(a=>{const href=a.getAttribute('href');const active=href==='/radar-badr/'?(path==='/radar-badr/'||path.endsWith('/radar-badr/')):path.includes(href);if(active){a.classList.add('on');a.setAttribute('aria-current','page')}});
 // discount badge from verified offer text
-document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.terms)')?.textContent.match(/(\d{1,3})%/);if(m&&+m[1]>=10){const b=document.createElement('span');b.className='badge';b.textContent='خصم '+m[1]+'%';c.appendChild(b)}});
+document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.terms)')?.textContent.match(/radar-badr/(\d{1,3})%/);if(m&&+m[1]>=10){const b=document.createElement('span');b.className='badge';b.textContent='خصم '+m[1]+'%';c.appendChild(b)}});
 
 // House ad slots: labeled, dismissible, no external network or tracking.
 (function(){
-  const base=(document.currentScript?.src||'').replace(/assets\/app\.js.*$/,'')||'/radar-badr/';
+  const base=(document.currentScript?.src||'').replace(/radar-badr/assets\/app\.js.*$/,'')||'/radar-badr/';
   const dismissed=id=>{try{return localStorage.getItem('rb-ad-'+id)==='1'}catch(e){return false}};
   function slot(id,cls,html){
     if(dismissed(id))return null;
@@ -41,4 +42,32 @@ document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.t
   const footer=document.querySelector('footer');
   const pre=slot('store','ad-preftr','<span class="ad-text"><strong>متجر رادار بدر:</strong> منتجات عملية مختارة بأسعار واضحة وطلب سهل.</span><a class="ad-cta" href="'+base+'store/">تسوق الآن</a>');
   if(footer&&pre){const wrap=document.createElement('div');wrap.className='wrap';wrap.appendChild(pre);footer.before(wrap)}
+})();
+
+// Local-only measurement: counts stay in this visitor's browser (localStorage).
+// No external tracking, no network calls. Owner view: add ?rb-stats=1 to any page URL.
+(function(){
+  const KEY='rb-stats-v1';
+  const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{copies:{},clicks:{}}}catch(e){return{copies:{},clicks:{}}}};
+  const bump=(kind,name)=>{try{const s=load();s[kind][name]=(s[kind][name]||0)+1;s.updated=new Date().toISOString();localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+  document.addEventListener('click',e=>{
+    const cp=e.target.closest('[data-copy],[data-ad-copy]');
+    if(cp)bump('copies',cp.dataset.copy||cp.dataset.adCopy);
+    const a=e.target.closest('a[href]');
+    if(a){
+      let host='';try{host=new URL(a.href).hostname}catch(err){}
+      if(host&&host!==location.hostname)bump('clicks',host);
+      if(a.href.includes('wa.me'))bump('clicks','whatsapp-order');
+    }
+  },true);
+  if(new URLSearchParams(location.search).has('rb-stats')){
+    const s=load();
+    const rows=o=>Object.entries(o).sort((x,y)=>y[1]-x[1]).map(([k,v])=>'<tr><td dir="auto">'+k+'</td><td>'+v+'</td></tr>').join('')||'<tr><td colspan="2">لا بيانات بعد على هذا الجهاز</td></tr>';
+    const d=document.createElement('section');
+    d.className='wrap';d.style.cssText='background:#fff;border:2px solid #0b6e5d;border-radius:18px;padding:16px;margin:16px auto';
+    d.innerHTML='<h2>قياس رادار بدر المحلي (هذا الجهاز فقط)</h2><p>نسخ الأكواد والنقرات الخارجية محفوظة في هذا المتصفح فقط، دون أي تتبع خارجي. آخر تحديث: '+(s.updated||'—')+'</p><h3>نسخ الأكواد</h3><table>'+rows(s.copies)+'</table><h3>النقرات الخارجية</h3><table>'+rows(s.clicks)+'</table><p><button id="rb-export" type="button">تنزيل JSON</button> <button id="rb-reset" type="button">تصفير</button></p>';
+    document.querySelector('main')?.prepend(d);
+    d.querySelector('#rb-export').onclick=()=>{const b=new Blob([JSON.stringify(s,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='radar-badr-local-stats.json';a.click()};
+    d.querySelector('#rb-reset').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
+  }
 })();
