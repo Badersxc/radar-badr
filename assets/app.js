@@ -1,7 +1,7 @@
 document.querySelectorAll('[data-copy]').forEach(b=>{const label=b.textContent;b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy)}catch(e){const t=document.createElement('textarea');t.value=b.dataset.copy;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}b.textContent='تم النسخ ✓ الصقه عند الدفع';b.classList.add('copied');setTimeout(()=>{b.textContent=label;b.classList.remove('copied')},2400)}});
 const q=document.getElementById('q');
 if(q){const cards=[...document.querySelectorAll('.card[data-cat]')];let cat='الكل';
-const norm=s=>s.replace(/radar-badr/[ً-ٰٟ]/g,'').replace(/radar-badr/[إأآ]/g,'ا').replace(/radar-badr/ة/g,'ه').replace(/radar-badr/ى/g,'ي').toLowerCase();
+const norm=s=>s.replace(/[ً-ٰٟ]/g,'').replace(/[إأآ]/g,'ا').replace(/radar-badr/ة/g,'ه').replace(/radar-badr/ى/g,'ي').toLowerCase();
 let empty=document.querySelector('.empty');
 if(!empty){empty=document.createElement('p');empty.className='empty';empty.textContent='لا توجد عروض مطابقة — جرّب كلمة أخرى أو تصنيفًا مختلفًا.';empty.hidden=true;cards[0]?.parentNode.after(empty)}
 function filt(){const t=norm(q.value.trim());let n=0;cards.forEach(c=>{const ok=(cat==='الكل'||c.dataset.cat===cat)&&norm(c.textContent).includes(t);c.style.display=ok?'':'none';if(ok)n++});
@@ -14,11 +14,11 @@ filt()}
 const path=location.pathname;
 document.querySelectorAll('.bottom-nav a').forEach(a=>{const href=a.getAttribute('href');const active=href==='/radar-badr/'?(path==='/radar-badr/'||path.endsWith('/radar-badr/')):path.includes(href);if(active){a.classList.add('on');a.setAttribute('aria-current','page')}});
 // discount badge from verified offer text
-document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.terms)')?.textContent.match(/radar-badr/(\d{1,3})%/);if(m&&+m[1]>=10){const b=document.createElement('span');b.className='badge';b.textContent='خصم '+m[1]+'%';c.appendChild(b)}});
+document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.terms)')?.textContent.match(/(\d{1,3})%/);if(m&&+m[1]>=10){const b=document.createElement('span');b.className='badge';b.textContent='خصم '+m[1]+'%';c.appendChild(b)}});
 
 // House ad slots: labeled, dismissible, no external network or tracking.
 (function(){
-  const base=(document.currentScript?.src||'').replace(/radar-badr/assets\/app\.js.*$/,'')||'/radar-badr/';
+  const base=(document.currentScript?.src||'').replace(/assets\/app\.js.*$/,'')||'/radar-badr/';
   const dismissed=id=>{try{return localStorage.getItem('rb-ad-'+id)==='1'}catch(e){return false}};
   function slot(id,cls,html){
     if(dismissed(id))return null;
@@ -74,15 +74,15 @@ document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.t
 
 // PWA: installable app (Android prompt / iOS instructions) + dark theme toggle.
 (function(){
-  const base=(document.currentScript?.src||'').replace(/radar-badr/assets\/app\.js.*$/,'')||'/radar-badr/';
+  const base=(document.currentScript?.src||'').replace(/assets\/app\.js.*$/,'')||'/radar-badr/';
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){
     addEventListener('load',()=>navigator.serviceWorker.register(base+'sw.js',{scope:base}).catch(()=>{}));
   }
   const bar=document.querySelector('header .bar');
   if(!bar)return;
   const wrap=document.createElement('div');wrap.className='pwa-actions';
-  const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/radar-badr/></svg>';
-  const sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/radar-badr/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/radar-badr/></svg>';
+  const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>';
+  const sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
   const themeBtn=document.createElement('button');
   themeBtn.type='button';themeBtn.className='icon-btn';
   const paint=()=>{const dark=document.documentElement.dataset.theme==='dark';
