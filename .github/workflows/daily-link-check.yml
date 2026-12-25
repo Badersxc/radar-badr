@@ -24,10 +24,10 @@ jobs:
         shell: bash
         run: |
           python3 - <<'PY'
-          import re, sys, time
+          import sys, time
           from concurrent.futures import ThreadPoolExecutor, as_completed
           from html.parser import HTMLParser
-          from urllib.error import HTTPError, URLError
+          from urllib.error import HTTPError
           from urllib.parse import urldefrag, urljoin, urlparse
           from urllib.request import Request, urlopen
           import xml.etree.ElementTree as ET
@@ -38,9 +38,8 @@ jobs:
               for attempt in range(3):
                   try:
                       req=Request(url, headers=UA, method=method)
-                      with urlopen(req, timeout=20) as r:
-                          body=r.read() if method=="GET" else b""
-                          return r.status, body, r.geturl()
+                      with urlopen(req, timeout=15) as r:
+                          return r.status, (r.read() if method=="GET" else b""), r.geturl()
                   except HTTPError as e:
                       if e.code in (429,500,502,503,504) and attempt<2:
                           time.sleep(2*(attempt+1)); continue
@@ -53,6 +52,8 @@ jobs:
               def __init__(self): super().__init__(); self.urls=[]
               def handle_starttag(self, tag, attrs):
                   d=dict(attrs)
+                  rel=set((d.get("rel") or "").lower().split())
+                  if tag=="link" and rel & {"preconnect","dns-prefetch"}: return
                   for key in ("href","src"):
                       if d.get(key): self.urls.append(d[key].strip())
           errors=[]; warnings=[]
@@ -65,15 +66,20 @@ jobs:
           if not pages: print("::error::السايت ماب الحي فارغ"); sys.exit(1)
           targets={BASE+"sitemap.xml":"sitemap", BASE+"robots.txt":"robots"}
           for page in pages: targets[page]="sitemap"
-          for page in pages:
+          def collect(page):
               status, body, final=fetch(page)
-              if status!=200:
-                  errors.append(f"صفحة من السايت ماب لا تعمل: {page} -> HTTP {status}"); continue
+              if status!=200: return page, status, []
               parser=Links(); parser.feed(body.decode("utf-8", errors="replace"))
+              urls=[]
               for raw in parser.urls:
                   if raw.startswith(("#","mailto:","tel:","javascript:","data:")): continue
                   url=urldefrag(urljoin(final, raw))[0]
-                  if urlparse(url).scheme in ("http","https"): targets.setdefault(url, page)
+                  if urlparse(url).scheme in ("http","https"): urls.append(url)
+              return page, status, urls
+          with ThreadPoolExecutor(max_workers=16) as pool:
+              for page, status, urls in pool.map(collect, pages):
+                  if status!=200: errors.append(f"صفحة من السايت ماب لا تعمل: {page} -> HTTP {status}")
+                  for url in urls: targets.setdefault(url, page)
           def is_internal(url):
               p=urlparse(url); return p.netloc=="badersxc.github.io" and p.path.startswith("/radar-badr")
           def check(item):
@@ -83,7 +89,7 @@ jobs:
                   gstatus, _, _=fetch(url, "GET")
                   if gstatus is not None: status=gstatus
               return url, source, status
-          with ThreadPoolExecutor(max_workers=8) as pool:
+          with ThreadPoolExecutor(max_workers=16) as pool:
               futures=[pool.submit(check, item) for item in sorted(targets.items())]
               for fut in as_completed(futures):
                   url, source, status=fut.result()
