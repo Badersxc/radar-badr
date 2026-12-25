@@ -15,3 +15,31 @@ const path=location.pathname;
 document.querySelectorAll('.bottom-nav a').forEach(a=>{const href=a.getAttribute('href');const active=href==='/radar-badr/'?(path==='/radar-badr/'||path.endsWith('/radar-badr/')):path.includes(href);if(active){a.classList.add('on');a.setAttribute('aria-current','page')}});
 // discount badge from verified offer text
 document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.terms)')?.textContent.match(/radar-badr/(\d{1,3})%/);if(m&&+m[1]>=10){const b=document.createElement('span');b.className='badge';b.textContent='خصم '+m[1]+'%';c.appendChild(b)}});
+
+// House ad slots: labeled, dismissible, no external network or tracking.
+(function(){
+  const base=(document.currentScript?.src||'').replace(/radar-badr/assets\/app\.js.*$/,'')||'/radar-badr/';
+  const dismissed=id=>{try{return localStorage.getItem('rb-ad-'+id)==='1'}catch(e){return false}};
+  function slot(id,cls,html){
+    if(dismissed(id))return null;
+    const d=document.createElement('aside');
+    d.className='ad-slot '+cls;d.setAttribute('aria-label','إعلان');
+    d.innerHTML='<span class="ad-tag">إعلان</span>'+html+'<button class="ad-close" type="button" aria-label="إغلاق الإعلان">✕</button>';
+    d.querySelector('.ad-close').onclick=()=>{try{localStorage.setItem('rb-ad-'+id,'1')}catch(e){}d.remove()};
+    const cp=d.querySelector('[data-ad-copy]');
+    if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText(cp.dataset.adCopy)}catch(e){}cp.textContent='تم النسخ ✓';setTimeout(()=>cp.textContent='انسخ الكود',2400)};
+    return d;
+  }
+  // 1) light top banner: noon code
+  const header=document.querySelector('header');
+  const top=slot('top','ad-top','<span class="ad-text"><strong>كود نون رادار بدر:</strong> خصم إضافي 10% حتى 35 ر.س بالكود <span class="ad-code" dir="auto">RADARSA</span></span><button class="ad-cta" type="button" data-ad-copy="RADARSA">انسخ الكود</button>');
+  if(header&&top)header.after(top);
+  // 2) in-feed banner inside offers grid: mumzworld code
+  const grid=document.querySelector('.grid');
+  const mid=slot('infeed','ad-infeed','<span class="ad-text"><strong>كود ممزورلد رادار بدر:</strong> خصم 10% بالكود <span class="ad-code" dir="auto">ONLY26</span> — تأكد من الخصم في السلة.</span><button class="ad-cta" type="button" data-ad-copy="ONLY26">انسخ الكود</button>');
+  if(grid&&mid){const cards=grid.querySelectorAll('.card');const anchor=cards[Math.min(3,cards.length-1)];if(anchor)anchor.after(mid);else grid.appendChild(mid)}
+  // 3) pre-footer banner: radar badr store
+  const footer=document.querySelector('footer');
+  const pre=slot('store','ad-preftr','<span class="ad-text"><strong>متجر رادار بدر:</strong> منتجات عملية مختارة بأسعار واضحة وطلب سهل.</span><a class="ad-cta" href="'+base+'store/">تسوق الآن</a>');
+  if(footer&&pre){const wrap=document.createElement('div');wrap.className='wrap';wrap.appendChild(pre);footer.before(wrap)}
+})();

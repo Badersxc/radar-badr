@@ -125,3 +125,18 @@ main>*:nth-child(2){animation-delay:.05s}main>*:nth-child(3){animation-delay:.1s
 .order-submit{grid-column:1/-1;border:0;cursor:pointer;font:inherit;font-weight:800;width:100%}
 .order-form .terms{grid-column:1/-1;margin:0}
 @media(max-width:640px){.order-form{grid-template-columns:1fr}.order-box{padding:16px}}
+
+/* Ad slots (house ads, no external network) */
+.ad-slot{position:relative;display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:linear-gradient(135deg,var(--soft),#fff);border:1px dashed rgba(11,110,93,.35);border-radius:var(--radius);padding:14px 16px;margin:16px auto;max-width:820px;box-sizing:border-box}
+.ad-slot .ad-tag{font-size:.72rem;font-weight:800;color:var(--teal);border:1px solid rgba(11,110,93,.4);border-radius:999px;padding:2px 9px;background:#fff}
+.ad-slot .ad-text{flex:1 1 220px;color:var(--ink);line-height:1.6}
+.ad-slot .ad-text strong{color:var(--navy)}
+.ad-slot .ad-code{font-weight:800;letter-spacing:.5px;color:var(--coral)}
+.ad-slot .ad-cta{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--teal);color:#fff;font-weight:800;text-decoration:none;border:0;cursor:pointer;font:inherit}
+.ad-slot .ad-cta:active{transform:scale(.97)}
+.ad-slot .ad-close{position:absolute;inset-inline-end:8px;top:8px;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:var(--ink);font-size:1.05rem;cursor:pointer;opacity:.55}
+.ad-slot .ad-close:hover{opacity:1;background:rgba(16,35,59,.06)}
+.ad-top{margin-top:12px}
+.ad-infeed{grid-column:1/-1;margin:2px 0}
+.ad-preftr{margin-bottom:22px}
+@media(max-width:640px){.ad-slot{padding:12px 14px}.ad-slot .ad-cta{width:100%;justify-content:center}}
