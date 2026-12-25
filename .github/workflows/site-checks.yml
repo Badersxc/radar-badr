@@ -1,0 +1,133 @@
+name: فحص HTML والسايت ماب عند النشر
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.html"
+      - "sitemap.xml"
+      - "robots.txt"
+      - ".github/workflows/site-checks.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: site-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: فحص HTML والسايت ماب
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: جلب المستودع
+        uses: actions/checkout@v4
+      - name: فحص ملفات HTML والسايت ماب وrobots.txt
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          from collections import Counter
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import unquote, urlparse
+          import xml.etree.ElementTree as ET
+          BASE = "https://badersxc.github.io/radar-badr/"
+          errors, warnings = [], []
+          VOID = {"area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"}
+          OPTIONAL = {"html","head","body","p","li","dt","dd","tr","td","th","thead","tbody","tfoot","option","optgroup"}
+          class Parser(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.stack=[]; self.ids=[]; self.title=[]; self.in_title=False; self.mismatch=[]
+              def handle_starttag(self, tag, attrs):
+                  d=dict(attrs)
+                  if d.get("id"): self.ids.append(d["id"])
+                  if tag=="title": self.in_title=True
+                  if tag not in VOID: self.stack.append(tag)
+              def handle_startendtag(self, tag, attrs):
+                  d=dict(attrs)
+                  if d.get("id"): self.ids.append(d["id"])
+              def handle_endtag(self, tag):
+                  if tag=="title": self.in_title=False
+                  if tag in VOID: return
+                  if tag in self.stack:
+                      while self.stack and self.stack[-1]!=tag:
+                          popped=self.stack.pop()
+                          if popped not in OPTIONAL: self.mismatch.append(popped)
+                      if self.stack: self.stack.pop()
+              def handle_data(self, data):
+                  if self.in_title: self.title.append(data)
+          html_files=sorted(p for p in Path(".").rglob("*.html") if ".github" not in p.parts)
+          if not html_files: errors.append("لا توجد ملفات HTML")
+          for path in html_files:
+              if path.name.startswith("google") and path.parent==Path("."): continue
+              try: text=path.read_text(encoding="utf-8")
+              except Exception as e:
+                  errors.append(f"{path}: تعذر قراءته كـ UTF-8 ({e})"); continue
+              if not text.strip(): errors.append(f"{path}: ملف فارغ"); continue
+              if not re.match(r"\s*<!doctype html>", text, re.I): errors.append(f"{path}: لا يبدأ بـ <!DOCTYPE html>")
+              if "</html>" not in text.lower(): errors.append(f"{path}: لا يوجد وسم إغلاق </html>")
+              parser=Parser()
+              try: parser.feed(text); parser.close()
+              except Exception as e: errors.append(f"{path}: خطأ تحليل HTML ({e})")
+              if not "".join(parser.title).strip(): errors.append(f"{path}: عنوان <title> مفقود أو فارغ")
+              if not re.search(r'<meta[^>]+charset=', text, re.I): warnings.append(f"{path}: meta charset مفقودة")
+              if not re.search(r'<meta[^>]+name=["\']viewport["\']', text, re.I): warnings.append(f"{path}: meta viewport مفقودة")
+              dup=[i for i,c in Counter(parser.ids).items() if c>1]
+              if dup: errors.append(f"{path}: معرفات id مكررة: {', '.join(sorted(dup)[:10])}")
+              unclosed=[t for t in parser.stack if t not in OPTIONAL]
+              if unclosed: errors.append(f"{path}: وسوم غير مغلقة: {', '.join(unclosed[:10])}")
+              for tag in parser.mismatch: errors.append(f"{path}: وسم <{tag}> أُغلق ضمنيًا بوسم آخر")
+          sitemap=Path("sitemap.xml")
+          if not sitemap.exists(): errors.append("sitemap.xml مفقود")
+          else:
+              try:
+                  root=ET.parse(sitemap).getroot()
+                  ns={"sm":"http://www.sitemaps.org/schemas/sitemap/0.9"}
+                  locs=[e.text.strip() for e in root.findall(".//sm:loc", ns) if e.text]
+                  if not locs: errors.append("sitemap.xml لا يحتوي روابط <loc>")
+                  dup=[u for u,c in Counter(locs).items() if c>1]
+                  if dup: errors.append(f"sitemap.xml: روابط مكررة: {dup[:5]}")
+                  for url in locs:
+                      if not url.startswith(BASE):
+                          errors.append(f"sitemap.xml: رابط خارج الموقع الحي: {url}"); continue
+                      rel=unquote(urlparse(url).path.removeprefix("/radar-badr/"))
+                      if rel in ("", "/"): candidates=[Path("index.html")]
+                      elif rel.endswith("/"): candidates=[Path(rel)/"index.html"]
+                      elif Path(rel).suffix: candidates=[Path(rel)]
+                      else: candidates=[Path(rel+".html"), Path(rel)/"index.html", Path(rel)]
+                      if not any(c.is_file() for c in candidates): errors.append(f"sitemap.xml: لا يوجد ملف مقابل للرابط {url}")
+                  print(f"روابط السايت ماب: {len(locs)}")
+              except ET.ParseError as e: errors.append(f"sitemap.xml: XML غير صالح ({e})")
+          robots=Path("robots.txt")
+          if not robots.exists(): errors.append("robots.txt مفقود")
+          elif f"Sitemap: {BASE}sitemap.xml" not in robots.read_text(encoding="utf-8", errors="replace"): errors.append("robots.txt لا يشير إلى السايت ماب الصحيح")
+          print(f"ملفات HTML المفحوصة: {len(html_files)}")
+          for w in warnings: print(f"::warning::{w}")
+          for e in errors: print(f"::error::{e}")
+          if errors:
+              print(f"فشل الفحص: {len(errors)} خطأ"); sys.exit(1)
+          print("نجح فحص HTML والسايت ماب")
+          PY
+  notify-failure:
+    name: تنبيه بالفشل
+    needs: check
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: إنشاء Issue تنبيه عند الفشل
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          title="تنبيه: فشل فحص HTML والسايت ماب"
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$title in:title" --json number --jq '.[0].number // empty')
+          body="فشل فحص HTML والسايت ماب في GitHub Actions. رابط التشغيل: $RUN_URL الفرع/الالتزام: $GITHUB_REF / $GITHUB_SHA"
+          if [ -n "$existing" ]; then gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"; else gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body"; fi
