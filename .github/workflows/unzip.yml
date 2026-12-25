@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Extract site to repo root and fix SEO URLs and paths
+      - name: Extract simplified site to repo root and fix paths
         run: |
           rm -rf /tmp/site && mkdir -p /tmp/site
           unzip -o radar-badr-public.zip -d /tmp/site
@@ -20,12 +20,13 @@ jobs:
             d=$(dirname "$f")
             cp -a "$d"/. /tmp/site/
           fi
+          rm -rf assets codes faq guides offers stores 404.html _headers index.html robots.txt sitemap.xml
           cp -a /tmp/site/. .
           rm -rf dist radar-badr-public radar-badr-public.zip
           grep -rl 'https://radar-badr.pages.dev' --exclude-dir=.git --exclude-dir=.github . | xargs -r sed -i 's|https://radar-badr.pages.dev|https://badersxc.github.io/radar-badr|g'
           python3 - <<'PY'
           import os, re
-          exts = ('.html', '.js', '.css', '.json', '.webmanifest')
+          exts = ('.html', '.js', '.css', '.json', '.webmanifest', '.xml', '.txt')
           pat = re.compile(r"(?<=[\"'\(])/(?!/|radar-badr/)")
           for root, dirs, files in os.walk('.'):
               dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
@@ -43,5 +44,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
-          git diff --cached --quiet || git commit -m 'Update site with correct SEO URLs and /radar-badr/ paths'
+          git diff --cached --quiet || git commit -m 'Publish simplified site with /radar-badr/ paths'
           git push
