@@ -11,20 +11,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Prefix absolute paths with /radar-badr
+      - name: Repair and prefix absolute paths with /radar-badr
         run: |
           python3 - <<'PY'
           import os, re
-          pat = re.compile(r'(?<=["\'\(])/(?!/|radar-badr/)')
+          pat = re.compile(r"(?<=[\"'\(])/(?!radar-badr/)(?=[A-Za-z0-9_-])")
+          root_pat = re.compile(r"(?<=[\"'])/(?=[\"'])")
+          repairs = [
+              ('"/radar-badr/>', '"/>'),
+              ("'/radar-badr/>", "'/ >".replace(' ', '')),
+              ('/radar-badr/[', '/['),
+              ('/radar-badr/(', '/('),
+              (r'/radar-badr/assets\/app', r'/assets\/app'),
+              ('%22/radar-badr/%3E', '/%3E'),
+          ]
           for root, dirs, files in os.walk('.'):
-              if '.git' in root or '.github' in root:
-                  continue
               dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
               for fn in files:
-                  if fn.rsplit('.',1)[-1].lower() in ('html','css','js'):
+                  ext = fn.rsplit('.', 1)[-1].lower()
+                  if ext in ('html', 'css', 'js', 'webmanifest'):
                       p = os.path.join(root, fn)
                       s = open(p, encoding='utf-8', errors='ignore').read()
-                      t = pat.sub('/radar-badr/', s)
+                      t = s
+                      for old, new in repairs:
+                          t = t.replace(old, new)
+                      if ext in ('html', 'css', 'webmanifest'):
+                          t = root_pat.sub('/radar-badr/', t)
+                          t = pat.sub('/radar-badr/', t)
                       if t != s:
                           open(p, 'w', encoding='utf-8').write(t)
                           print('fixed', p)
@@ -34,5 +47,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
-          git diff --cached --quiet || git commit -m 'Prefix absolute paths for GitHub Pages subpath'
+          git diff --cached --quiet || git commit -m 'Repair path prefixing and restore PWA/theme script'
           git push
