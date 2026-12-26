@@ -1,0 +1,80 @@
+{
+  "name": "رادار بدر — عروض وأكواد خصم السعودية",
+  "short_name": "رادار بدر",
+  "description": "عروض وأكواد خصم موثقة للمتاجر السعودية، مع الشروط وتاريخ التحقق وروابط مباشرة للمتاجر.",
+  "lang": "ar-SA",
+  "dir": "rtl",
+  "start_url": ".",
+  "scope": ".",
+  "id": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#10233b",
+  "background_color": "#102b4b",
+  "categories": [
+    "shopping",
+    "finance"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "عرض اليوم",
+      "url": "today/",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "راصد العروض",
+      "url": "offers/",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "أكواد خصم",
+      "url": "codes/",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "متجر رادار بدر",
+      "url": "store/",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
