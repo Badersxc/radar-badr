@@ -12,13 +12,13 @@ document.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{document.querySel
 filt()}
 // active bottom-nav item
 const path=location.pathname;
-document.querySelectorAll('.bottom-nav a').forEach(a=>{const href=a.getAttribute('href');const active=href==='/radar-badr/'?(path==='/radar-badr/'||path.endsWith('/radar-badr/')):path.includes(href);if(active){a.classList.add('on');a.setAttribute('aria-current','page')}});
+document.querySelectorAll('.bottom-nav a').forEach(a=>{const href=a.getAttribute('href');const active=href==='/'?(path==='/'||path.endsWith('/radar-badr/')):path.includes(href);if(active){a.classList.add('on');a.setAttribute('aria-current','page')}});
 // discount badge from verified offer text
 document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.terms)')?.textContent.match(/(\d{1,3})%/);if(m&&+m[1]>=10){const b=document.createElement('span');b.className='badge';b.textContent='خصم '+m[1]+'%';c.appendChild(b)}});
 
 // House ad slots: labeled, dismissible, no external network or tracking.
 (function(){
-  const base=(document.currentScript?.src||'').replace(/assets\/app\.js.*$/,'')||'/radar-badr/';
+  const base=(document.currentScript?.src||'').replace(/assets\/app\.js.*$/,'')||'/';
   const dismissed=id=>{try{return localStorage.getItem('rb-ad-'+id)==='1'}catch(e){return false}};
   function slot(id,cls,html){
     if(dismissed(id))return null;
@@ -36,7 +36,7 @@ document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.t
   if(header&&top)header.after(top);
   // 2) in-feed banner inside offers grid: mumzworld code
   const grid=document.querySelector('.grid');
-  const mid=slot('infeed','ad-infeed','<span class="ad-text"><strong>كود ممزورلد رادار بدر:</strong> خصم 10% بالكود <span class="ad-code" dir="auto">ONLY26</span> — تأكد من الخصم في السلة.</span><button class="ad-cta" type="button" data-ad-copy="ONLY26">انسخ الكود</button>');
+  const mid=slot('infeed','ad-infeed','<span class="ad-text"><strong>كود ممزورلد رادار بدر:</strong> خصم 10% بحد أقصى 40 ر.س بالكود <span class="ad-code" dir="auto">ONLY26</span> — تأكد من الخصم في السلة.</span><button class="ad-cta" type="button" data-ad-copy="ONLY26">انسخ الكود</button>');
   if(grid&&mid){const cards=grid.querySelectorAll('.card');const anchor=cards[Math.min(3,cards.length-1)];if(anchor)anchor.after(mid);else grid.appendChild(mid)}
   // 3) pre-footer banner: radar badr store
   const footer=document.querySelector('footer');
@@ -74,7 +74,7 @@ document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.t
 
 // PWA: installable app (Android prompt / iOS instructions) + dark theme toggle.
 (function(){
-  const base=(document.currentScript?.src||'').replace(/assets\/app\.js.*$/,'')||'/radar-badr/';
+  const base=(document.currentScript?.src||'').replace(/assets\/app\.js.*$/,'')||'/';
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){
     addEventListener('load',()=>navigator.serviceWorker.register(base+'sw.js',{scope:base}).catch(()=>{}));
   }

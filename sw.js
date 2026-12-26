@@ -1,5 +1,5 @@
 /* رادار بدر — service worker: offline fallback + fast repeat visits */
-const CACHE = 'radar-badr-v1';
+const CACHE = 'radar-badr-v2';
 const CORE = ['./', './offline.html', './manifest.webmanifest',
   './assets/styles.css', './assets/app.js', './assets/logo.webp',
   './assets/icons/icon-192.png', './assets/icons/icon-512.png',
