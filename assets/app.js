@@ -8,6 +8,7 @@ function filt(){const t=norm(q.value.trim());let n=0;cards.forEach(c=>{const ok=
 const count=document.getElementById('count');if(count)count.textContent=n===0?'لا نتائج':n===1?'عرض واحد':n+' عرضًا';
 empty.hidden=n!==0}
 q.oninput=filt;
+const qp=new URLSearchParams(location.search).get('q');if(qp)q.value=qp;
 document.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-pressed','false')});ch.classList.add('on');ch.setAttribute('aria-pressed','true');cat=ch.dataset.cat;filt()});
 filt()}
 // active bottom-nav item
