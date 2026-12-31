@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "DataCatalog",
   "name": "كتالوج رادار بدر المنظم",
-  "description": "منتجات وأكواد موثقة من رادار بدر لاكتشاف المنتجات بالذكاء الاصطناعي. الأسعار آخر سعر موثق بتاريخ الفحص وقد تتغير؛ لا مخزون مؤكد هنا. روابط أمازون تحمل وسم التسويق radarbadr-21 (إعلان).",
+  "description": "منتجات وأكواد موثقة من رادار بدر لاكتشاف المنتجات بالذكاء الاصطناعي. الأسعار والتوفر آخر تحقق حي من Amazon.sa بتاريخ 2026-12-31 وقد يتغيران؛ تأكد قبل الطلب. روابط أمازون تحمل وسم التسويق radarbadr-21 (إعلان).",
   "url": "https://badersxc.github.io/radar-badr/catalog.json",
   "inLanguage": "ar-SA",
   "dateModified": "2026-12-31",
@@ -15,7 +15,7 @@
     {
       "@type": "Product",
       "name": "حقيبة GUESS Noelle Tote النسائية",
-      "description": "حقيبة واسعة عملية للدوام والطلعات، بسعر قائمة 433.73 ر.س عند الفحص.",
+      "description": "حقيبة واسعة عملية للدوام والطلعات.",
       "category": "أزياء",
       "brand": {
         "@type": "Brand",
@@ -33,7 +33,7 @@
         {
           "@type": "PropertyValue",
           "name": "priceCheckedAt",
-          "value": "2026-12-16"
+          "value": "2026-12-31"
         },
         {
           "@type": "PropertyValue",
@@ -45,21 +45,27 @@
         "@type": "Offer",
         "url": "https://www.amazon.sa/dp/B0F7LT7556?tag=radarbadr-21",
         "priceCurrency": "SAR",
-        "price": 284.99,
-        "priceValidUntil": "2026-12-16",
+        "price": 352.2,
+        "priceValidUntil": "2026-12-31",
         "seller": {
           "@type": "Organization",
           "name": "Amazon.sa"
         },
-        "description": "رابط تسويق بالعمولة — إعلان"
+        "description": "رابط تسويق بالعمولة — إعلان",
+        "availability": "in_stock",
+        "condition": "new",
+        "itemCondition": "https://schema.org/NewCondition"
       },
       "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-16"
+      "priceCheckedAt": "2026-12-31",
+      "image": "https://m.media-amazon.com/images/I/71nR7fYtKTL._AC_UY300_.jpg",
+      "availability": "in_stock",
+      "condition": "new"
     },
     {
       "@type": "Product",
       "name": "ماسكارا L'Oréal Paris Volume Million Lashes Panorama السوداء",
-      "description": "من الأكثر مبيعًا في الماسكارا بأمازون السعودية، بسعر قائمة 59 ر.س عند الفحص.",
+      "description": "من الأكثر مبيعًا في الماسكارا بأمازون السعودية.",
       "category": "جمال",
       "brand": {
         "@type": "Brand",
@@ -77,7 +83,7 @@
         {
           "@type": "PropertyValue",
           "name": "priceCheckedAt",
-          "value": "2026-12-24"
+          "value": "2026-12-31"
         },
         {
           "@type": "PropertyValue",
@@ -89,16 +95,22 @@
         "@type": "Offer",
         "url": "https://www.amazon.sa/dp/B0CJ5GW8RY?tag=radarbadr-21",
         "priceCurrency": "SAR",
-        "price": 31.2,
-        "priceValidUntil": "2026-12-24",
+        "price": 27.3,
+        "priceValidUntil": "2026-12-31",
         "seller": {
           "@type": "Organization",
           "name": "Amazon.sa"
         },
-        "description": "رابط تسويق بالعمولة — إعلان"
+        "description": "رابط تسويق بالعمولة — إعلان",
+        "availability": "in_stock",
+        "condition": "new",
+        "itemCondition": "https://schema.org/NewCondition"
       },
       "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-24"
+      "priceCheckedAt": "2026-12-31",
+      "image": "https://m.media-amazon.com/images/I/51Y9YcX3J9L._AC_SX569_.jpg",
+      "availability": "in_stock",
+      "condition": "new"
     },
     {
       "@type": "Product",
@@ -121,7 +133,7 @@
         {
           "@type": "PropertyValue",
           "name": "priceCheckedAt",
-          "value": "2026-12-27"
+          "value": "2026-12-31"
         },
         {
           "@type": "PropertyValue",
@@ -133,16 +145,22 @@
         "@type": "Offer",
         "url": "https://www.amazon.sa/dp/B01AVQUFUW?tag=radarbadr-21",
         "priceCurrency": "SAR",
-        "price": 70.15,
-        "priceValidUntil": "2026-12-27",
+        "price": 69.99,
+        "priceValidUntil": "2026-12-31",
         "seller": {
           "@type": "Organization",
           "name": "Amazon.sa"
         },
-        "description": "رابط تسويق بالعمولة — إعلان"
+        "description": "رابط تسويق بالعمولة — إعلان",
+        "availability": "in_stock",
+        "condition": "new",
+        "itemCondition": "https://schema.org/NewCondition"
       },
       "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-27"
+      "priceCheckedAt": "2026-12-31",
+      "image": "https://m.media-amazon.com/images/I/51Q1NfxY7QL._AC_SX679_.jpg",
+      "availability": "in_stock",
+      "condition": "new"
     },
     {
       "@type": "Product",
@@ -165,7 +183,7 @@
         {
           "@type": "PropertyValue",
           "name": "priceCheckedAt",
-          "value": "2026-12-28"
+          "value": "2026-12-31"
         },
         {
           "@type": "PropertyValue",
@@ -177,16 +195,22 @@
         "@type": "Offer",
         "url": "https://www.amazon.sa/dp/B07RSCK4XS?tag=radarbadr-21",
         "priceCurrency": "SAR",
-        "price": 89.0,
-        "priceValidUntil": "2026-12-28",
+        "price": 67.64,
+        "priceValidUntil": "2026-12-31",
         "seller": {
           "@type": "Organization",
           "name": "Amazon.sa"
         },
-        "description": "رابط تسويق بالعمولة — إعلان"
+        "description": "رابط تسويق بالعمولة — إعلان",
+        "availability": "in_stock",
+        "condition": "new",
+        "itemCondition": "https://schema.org/NewCondition"
       },
       "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-28"
+      "priceCheckedAt": "2026-12-31",
+      "image": "https://m.media-amazon.com/images/I/81rK2F4qXLL._AC_SX679_.jpg",
+      "availability": "in_stock",
+      "condition": "new"
     },
     {
       "@type": "Product",
@@ -209,7 +233,7 @@
         {
           "@type": "PropertyValue",
           "name": "priceCheckedAt",
-          "value": "2026-12-27"
+          "value": "2026-12-31"
         },
         {
           "@type": "PropertyValue",
@@ -222,15 +246,21 @@
         "url": "https://www.amazon.sa/dp/B0C59BYVTQ?tag=radarbadr-21",
         "priceCurrency": "SAR",
         "price": 161.99,
-        "priceValidUntil": "2026-12-27",
+        "priceValidUntil": "2026-12-31",
         "seller": {
           "@type": "Organization",
           "name": "Amazon.sa"
         },
-        "description": "رابط تسويق بالعمولة — إعلان"
+        "description": "رابط تسويق بالعمولة — إعلان",
+        "availability": "in_stock",
+        "condition": "new",
+        "itemCondition": "https://schema.org/NewCondition"
       },
       "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-27"
+      "priceCheckedAt": "2026-12-31",
+      "image": "https://m.media-amazon.com/images/I/41n1P2zO5pL._AC_SX679_.jpg",
+      "availability": "in_stock",
+      "condition": "new"
     },
     {
       "@type": "Product",
@@ -253,7 +283,7 @@
         {
           "@type": "PropertyValue",
           "name": "priceCheckedAt",
-          "value": "2026-12-30"
+          "value": "2026-12-31"
         },
         {
           "@type": "PropertyValue",
@@ -266,61 +296,21 @@
         "url": "https://www.amazon.sa/dp/B07FPFK993?tag=radarbadr-21",
         "priceCurrency": "SAR",
         "price": 88.95,
-        "priceValidUntil": "2026-12-30",
+        "priceValidUntil": "2026-12-31",
         "seller": {
           "@type": "Organization",
           "name": "Amazon.sa"
         },
-        "description": "رابط تسويق بالعمولة — إعلان"
+        "description": "رابط تسويق بالعمولة — إعلان",
+        "availability": "in_stock",
+        "condition": "new",
+        "itemCondition": "https://schema.org/NewCondition"
       },
-      "image": "https://badersxc.github.io/radar-badr/assets/products/sanita-bambi-size3.jpg",
+      "image": "https://m.media-amazon.com/images/I/81sX9dLkZJL._AC_SX679_.jpg",
       "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-best-sellers-today/",
-      "priceCheckedAt": "2026-12-30"
-    },
-    {
-      "@type": "Product",
-      "name": "توصيلة Belkin 8 منافذ طاقة مع USB-C وUSB-A وسلك 2 متر",
-      "description": "8 منافذ طاقة، منفذ USB-C ومنفذ USB-A، سلك 2 متر، حماية من اندفاع التيار 900 جول، بلا كود. السعر موثق 30 ديسمبر 2026 والبائع Amazon.sa.",
-      "category": "إلكترونيات",
-      "brand": {
-        "@type": "Brand",
-        "name": "Belkin"
-      },
-      "sku": "B0C9TC7VYW",
-      "mpn": "B0C9TC7VYW",
-      "url": "https://badersxc.github.io/radar-badr/offers/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B0C9TC7VYW"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-30"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B0C9TC7VYW?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 99.0,
-        "priceValidUntil": "2026-12-30",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان"
-      },
-      "image": "https://badersxc.github.io/radar-badr/assets/offers/belkin-amazon-2026-12-30.jpg",
-      "sourcePage": "https://badersxc.github.io/radar-badr/offers/",
-      "priceCheckedAt": "2026-12-30"
+      "priceCheckedAt": "2026-12-31",
+      "availability": "in_stock",
+      "condition": "new"
     },
     {
       "@type": "Product",
@@ -343,7 +333,7 @@
         {
           "@type": "PropertyValue",
           "name": "priceCheckedAt",
-          "value": "2026-12-25"
+          "value": "2026-12-31"
         },
         {
           "@type": "PropertyValue",
@@ -356,15 +346,21 @@
         "url": "https://www.amazon.sa/dp/B07W5JKP66?tag=radarbadr-21",
         "priceCurrency": "SAR",
         "price": 444.0,
-        "priceValidUntil": "2026-12-25",
+        "priceValidUntil": "2026-12-31",
         "seller": {
           "@type": "Organization",
           "name": "Amazon.sa"
         },
-        "description": "رابط تسويق بالعمولة — إعلان"
+        "description": "رابط تسويق بالعمولة — إعلان",
+        "availability": "in_stock",
+        "condition": "new",
+        "itemCondition": "https://schema.org/NewCondition"
       },
       "sourcePage": "https://badersxc.github.io/radar-badr/offers/",
-      "priceCheckedAt": "2026-12-25"
+      "priceCheckedAt": "2026-12-31",
+      "image": "https://m.media-amazon.com/images/I/41Tp3C2IdPL._AC_SX679_.jpg",
+      "availability": "in_stock",
+      "condition": "new"
     }
   ],
   "discountCodes": [
