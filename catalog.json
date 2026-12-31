@@ -3,13 +3,13 @@
   "@type": "DataCatalog",
   "name": "كتالوج رادار بدر المنظم",
   "description": "منتجات وأكواد موثقة من رادار بدر لاكتشاف المنتجات بالذكاء الاصطناعي. الأسعار والتوفر آخر تحقق حي من Amazon.sa بتاريخ 2026-12-31 وقد يتغيران؛ تأكد قبل الطلب. روابط أمازون تحمل وسم التسويق radarbadr-21 (إعلان).",
-  "url": "https://badersxc.github.io/radar-badr/catalog.json",
+  "url": "https://radarbadr.top/catalog.json",
   "inLanguage": "ar-SA",
   "dateModified": "2026-12-31",
   "publisher": {
     "@type": "Organization",
     "name": "رادار بدر",
-    "url": "https://badersxc.github.io/radar-badr/"
+    "url": "https://radarbadr.top/"
   },
   "products": [
     {
@@ -23,7 +23,7 @@
       },
       "sku": "B0F7LT7556",
       "mpn": "B0F7LT7556",
-      "url": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -56,7 +56,7 @@
         "condition": "new",
         "itemCondition": "https://schema.org/NewCondition"
       },
-      "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
       "image": "https://m.media-amazon.com/images/I/71nR7fYtKTL._AC_UY300_.jpg",
       "availability": "in_stock",
@@ -73,7 +73,7 @@
       },
       "sku": "B0CJ5GW8RY",
       "mpn": "B0CJ5GW8RY",
-      "url": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -106,7 +106,7 @@
         "condition": "new",
         "itemCondition": "https://schema.org/NewCondition"
       },
-      "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
       "image": "https://m.media-amazon.com/images/I/51Y9YcX3J9L._AC_SX569_.jpg",
       "availability": "in_stock",
@@ -123,7 +123,7 @@
       },
       "sku": "B01AVQUFUW",
       "mpn": "B01AVQUFUW",
-      "url": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -156,7 +156,7 @@
         "condition": "new",
         "itemCondition": "https://schema.org/NewCondition"
       },
-      "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
       "image": "https://m.media-amazon.com/images/I/51Q1NfxY7QL._AC_SX679_.jpg",
       "availability": "in_stock",
@@ -173,7 +173,7 @@
       },
       "sku": "B07RSCK4XS",
       "mpn": "B07RSCK4XS",
-      "url": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -206,7 +206,7 @@
         "condition": "new",
         "itemCondition": "https://schema.org/NewCondition"
       },
-      "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
       "image": "https://m.media-amazon.com/images/I/81rK2F4qXLL._AC_SX679_.jpg",
       "availability": "in_stock",
@@ -223,7 +223,7 @@
       },
       "sku": "B0C59BYVTQ",
       "mpn": "B0C59BYVTQ",
-      "url": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -256,7 +256,7 @@
         "condition": "new",
         "itemCondition": "https://schema.org/NewCondition"
       },
-      "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
+      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
       "image": "https://m.media-amazon.com/images/I/41n1P2zO5pL._AC_SX679_.jpg",
       "availability": "in_stock",
@@ -273,7 +273,7 @@
       },
       "sku": "B07FPFK993",
       "mpn": "B07FPFK993",
-      "url": "https://badersxc.github.io/radar-badr/guides/amazon-best-sellers-today/",
+      "url": "https://radarbadr.top/guides/amazon-best-sellers-today/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -307,7 +307,7 @@
         "itemCondition": "https://schema.org/NewCondition"
       },
       "image": "https://m.media-amazon.com/images/I/81sX9dLkZJL._AC_SX679_.jpg",
-      "sourcePage": "https://badersxc.github.io/radar-badr/guides/amazon-best-sellers-today/",
+      "sourcePage": "https://radarbadr.top/guides/amazon-best-sellers-today/",
       "priceCheckedAt": "2026-12-31",
       "availability": "in_stock",
       "condition": "new"
@@ -323,7 +323,7 @@
       },
       "sku": "B07W5JKP66",
       "mpn": "B07W5JKP66",
-      "url": "https://badersxc.github.io/radar-badr/offers/",
+      "url": "https://radarbadr.top/offers/",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -356,7 +356,7 @@
         "condition": "new",
         "itemCondition": "https://schema.org/NewCondition"
       },
-      "sourcePage": "https://badersxc.github.io/radar-badr/offers/",
+      "sourcePage": "https://radarbadr.top/offers/",
       "priceCheckedAt": "2026-12-31",
       "image": "https://m.media-amazon.com/images/I/41Tp3C2IdPL._AC_SX679_.jpg",
       "availability": "in_stock",
@@ -371,7 +371,7 @@
       "benefitType": "خصم إضافي",
       "areaServed": "السعودية",
       "validThrough": "2027-04-30",
-      "url": "https://badersxc.github.io/radar-badr/codes/noon/",
+      "url": "https://radarbadr.top/codes/noon/",
       "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
     },
     {
@@ -381,7 +381,7 @@
       "benefitType": "خصم للمستخدمين الجدد",
       "areaServed": "88 دولة",
       "validThrough": null,
-      "url": "https://badersxc.github.io/radar-badr/codes/temu/",
+      "url": "https://radarbadr.top/codes/temu/",
       "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
     },
     {
@@ -391,7 +391,7 @@
       "benefitType": "خصم",
       "areaServed": "دول الخليج",
       "validThrough": null,
-      "url": "https://badersxc.github.io/radar-badr/codes/mumzworld/",
+      "url": "https://radarbadr.top/codes/mumzworld/",
       "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
     },
     {
@@ -401,7 +401,7 @@
       "benefitType": "كاش باك",
       "areaServed": "السعودية والإمارات",
       "validThrough": null,
-      "url": "https://badersxc.github.io/radar-badr/codes/namshi/",
+      "url": "https://radarbadr.top/codes/namshi/",
       "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
     },
     {
@@ -411,7 +411,7 @@
       "benefitType": "خصم وكاش باك",
       "areaServed": "السعودية والخليج والأردن والعراق",
       "validThrough": null,
-      "url": "https://badersxc.github.io/radar-badr/codes/vogacloset/",
+      "url": "https://radarbadr.top/codes/vogacloset/",
       "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
     },
     {
@@ -421,7 +421,7 @@
       "benefitType": "خصم",
       "areaServed": "السعودية والإمارات",
       "validThrough": null,
-      "url": "https://badersxc.github.io/radar-badr/codes/go-sport/",
+      "url": "https://radarbadr.top/codes/go-sport/",
       "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
     },
     {
@@ -431,17 +431,17 @@
       "benefitType": "خصم",
       "areaServed": "البحرين والكويت والسعودية والإمارات",
       "validThrough": null,
-      "url": "https://badersxc.github.io/radar-badr/codes/hm/",
+      "url": "https://radarbadr.top/codes/hm/",
       "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
     }
   ],
   "pages": {
-    "home": "https://badersxc.github.io/radar-badr/",
-    "codes": "https://badersxc.github.io/radar-badr/codes/",
-    "offers": "https://badersxc.github.io/radar-badr/offers/",
-    "amazonBestSellers": "https://badersxc.github.io/radar-badr/guides/amazon-best-sellers-today/",
-    "amazonPicks": "https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/",
-    "ramadan": "https://badersxc.github.io/radar-badr/ramadan/",
-    "store": "https://badersxc.github.io/radar-badr/store/"
+    "home": "https://radarbadr.top/",
+    "codes": "https://radarbadr.top/codes/",
+    "offers": "https://radarbadr.top/offers/",
+    "amazonBestSellers": "https://radarbadr.top/guides/amazon-best-sellers-today/",
+    "amazonPicks": "https://radarbadr.top/guides/amazon-saudi-picks/",
+    "ramadan": "https://radarbadr.top/ramadan/",
+    "store": "https://radarbadr.top/store/"
   }
 }

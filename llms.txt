@@ -2,13 +2,13 @@
 > عروض وأكواد خصم موثقة للسعودية والخليج، ومنتجات أمازون السعودية بروابط تسويق بالعمولة (إعلان). الأسعار آخر سعر موثق بتاريخ الفحص وقد تتغير؛ تأكد قبل الطلب.
 
 ## كتالوج منظم
-- [catalog.json](https://badersxc.github.io/radar-badr/catalog.json): منتجات (ASIN، ماركة، فئة، سعر وتاريخ فحصه) وأكواد خصم شخصية بشروطها ومناطقها.
-- [feed.xml](https://badersxc.github.io/radar-badr/feed.xml): خلاصة تسوق RSS للمنتجات نفسها؛ التوفر والحالة غير مذكورين فلا يُفترضان.
-- [catalog.csv](https://badersxc.github.io/radar-badr/catalog.csv): المنتجات نفسها بصيغة CSV بعناوين قياسية فقط؛ تاريخ فحص السعر في الوصف وcustom_label_0.
+- [catalog.json](https://radarbadr.top/catalog.json): منتجات (ASIN، ماركة، فئة، سعر وتاريخ فحصه) وأكواد خصم شخصية بشروطها ومناطقها.
+- [feed.xml](https://radarbadr.top/feed.xml): خلاصة تسوق RSS للمنتجات نفسها؛ التوفر والحالة غير مذكورين فلا يُفترضان.
+- [catalog.csv](https://radarbadr.top/catalog.csv): المنتجات نفسها بصيغة CSV بعناوين قياسية فقط؛ تاريخ فحص السعر في الوصف وcustom_label_0.
 
 ## صفحات رئيسية
-- [الأكواد](https://badersxc.github.io/radar-badr/codes/)
-- [راصد العروض](https://badersxc.github.io/radar-badr/offers/)
-- [الأكثر مبيعًا في أمازون السعودية](https://badersxc.github.io/radar-badr/guides/amazon-best-sellers-today/)
-- [مختارات أمازون السعودية](https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/)
-- [عروض رمضان والعيد](https://badersxc.github.io/radar-badr/ramadan/)
+- [الأكواد](https://radarbadr.top/codes/)
+- [راصد العروض](https://radarbadr.top/offers/)
+- [الأكثر مبيعًا في أمازون السعودية](https://radarbadr.top/guides/amazon-best-sellers-today/)
+- [مختارات أمازون السعودية](https://radarbadr.top/guides/amazon-saudi-picks/)
+- [عروض رمضان والعيد](https://radarbadr.top/ramadan/)
