@@ -361,6 +361,56 @@
       "image": "https://m.media-amazon.com/images/I/41Tp3C2IdPL._AC_SX679_.jpg",
       "availability": "in_stock",
       "condition": "new"
+    },
+    {
+      "@type": "Product",
+      "name": "توصيلة Belkin 8 منافذ طاقة مع USB-C وUSB-A وسلك 2 متر",
+      "description": "8 منافذ طاقة، منفذ USB-C ومنفذ USB-A، سلك 2 متر، حماية من اندفاع التيار 900 جول، بلا كود. السعر 99 ر.س بدل 181.74 ر.س عند الفحص والبائع Amazon.sa.",
+      "category": "إلكترونيات",
+      "brand": {
+        "@type": "Brand",
+        "name": "Belkin"
+      },
+      "sku": "B0C9TC7VYW",
+      "mpn": "B0C9TC7VYW",
+      "url": "https://radarbadr.top/offers/",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "ASIN",
+          "value": "B0C9TC7VYW"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "priceCheckedAt",
+          "value": "2026-12-31"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "priceNote",
+          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.amazon.sa/dp/B0C9TC7VYW?tag=radarbadr-21",
+        "priceCurrency": "SAR",
+        "price": 99.0,
+        "priceValidUntil": "2026-12-31",
+        "seller": {
+          "@type": "Organization",
+          "name": "Amazon.sa"
+        },
+        "description": "رابط تسويق بالعمولة — إعلان",
+        "availability": "in_stock",
+        "condition": "new",
+        "itemCondition": "https://schema.org/NewCondition"
+      },
+      "sourcePage": "https://radarbadr.top/offers/",
+      "priceCheckedAt": "2026-12-31",
+      "image": "https://m.media-amazon.com/images/I/61JjVRFHHhL._AC_SX679_.jpg",
+      "availability": "in_stock",
+      "condition": "new"
     }
   ],
   "discountCodes": [

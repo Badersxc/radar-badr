@@ -3,7 +3,7 @@
 
 ## كتالوج منظم
 - [catalog.json](https://radarbadr.top/catalog.json): منتجات (ASIN، ماركة، فئة، سعر وتاريخ فحصه) وأكواد خصم شخصية بشروطها ومناطقها.
-- [feed.xml](https://radarbadr.top/feed.xml): خلاصة تسوق RSS للمنتجات نفسها؛ التوفر والحالة غير مذكورين فلا يُفترضان.
+- [feed.xml](https://radarbadr.top/feed.xml): خلاصة تسوق RSS للمنتجات نفسها؛ التوفر والحالة مذكوران كما تحققا بتاريخ فحص السعر، وقد يتغيران.
 - [catalog.csv](https://radarbadr.top/catalog.csv): المنتجات نفسها بصيغة CSV بعناوين قياسية فقط؛ تاريخ فحص السعر في الوصف وcustom_label_0.
 
 ## صفحات رئيسية

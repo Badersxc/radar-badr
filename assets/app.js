@@ -13,7 +13,7 @@ document.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{document.querySel
 filt()}
 // active bottom-nav item
 const path=location.pathname;
-document.querySelectorAll('.bottom-nav a').forEach(a=>{const href=a.getAttribute('href');const active=href==='/'?(path==='/'||path.endsWith('/')):path.includes(href);if(active){a.classList.add('on');a.setAttribute('aria-current','page')}});
+document.querySelectorAll('.bottom-nav a').forEach(a=>{const href=a.getAttribute('href');const active=href==='/'?(path==='/'):path.includes(href);if(active){a.classList.add('on');a.setAttribute('aria-current','page')}});
 // discount badge from verified offer text
 document.querySelectorAll('.card').forEach(c=>{const m=c.querySelector('p:not(.terms)')?.textContent.match(/(\d{1,3})%/);if(m&&+m[1]>=10){const b=document.createElement('span');b.className='badge';b.textContent='خصم '+m[1]+'%';c.appendChild(b)}});
 
