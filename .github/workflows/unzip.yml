@@ -16,35 +16,36 @@ jobs:
           rm -rf /tmp/site && mkdir -p /tmp/site
           unzip -o radar-badr-public.zip -d /tmp/site
           if [ ! -f /tmp/site/index.html ]; then
-            f=$(find /tmp/site -name index.html | awk '{print length, $0}' | sort -n | head -n 1 | cut -d' ' -f2-)
+            f=$(find /tmp/site -name index.html | awk '{ print length, $0 }' | sort -n | head -1 | cut -d' ' -f2-)
             d=$(dirname "$f")
             cp -a "$d"/. /tmp/site/
           fi
           rm -rf assets codes faq guides offers store stores today 404.html _headers index.html offline.html manifest.webmanifest sw.js robots.txt sitemap.xml
           cp -a /tmp/site/. .
           rm -rf dist radar-badr-public radar-badr-public.zip
-          grep -rl 'https://radar-badr.pages.dev' --exclude-dir=.git --exclude-dir=.github . | xargs -r sed -i 's|https://radar-badr.pages.dev|https://badersxc.github.io/radar-badr|g'
+          printf 'radarbadr.top\n' > CNAME
+          grep -rlE 'radar-badr\.pages\.dev|badersxc\.github\.io/radar-badr|radarbadr\.top/radar-badr/' --exclude-dir=.git --exclude-dir=.github . | xargs -r sed -i -e 's|https://radar-badr\.pages\.dev|https://radarbadr.top|g' -e 's|https://badersxc\.github\.io/radar-badr|https://radarbadr.top|g' -e 's|https://radarbadr\.top/radar-badr/|https://radarbadr.top/|g'
           python3 - <<'PY'
           import os, re
-          exts = ('.html', '.css', '.json', '.webmanifest', '.xml', '.txt')
-          pat = re.compile(r"(?<=[\"'\(])/(?!radar-badr/)(?=[A-Za-z0-9_-])")
-          root_pat = re.compile(r"(?<=[\"'])/(?=[\"'])")
-          for root, dirs, files in os.walk('.'):
-              dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
-              for fn in files:
-                  if fn.endswith(exts):
-                      p = os.path.join(root, fn)
+          pat = re.compile(r"(?<=[\"'(\[\s])/radar-badr/(?=[A-Za-z0-9_-])")
+          root = re.compile(r"(?<=[\"'])/radar-badr(?=[\"'])")
+          exts = ('.html', '.css', '.js', '.json', '.xml', '.txt', '.webmanifest')
+          for dp, dns, fns in os.walk('.'):
+              dns[:] = [d for d in dns if d not in ('.git', '.github')]
+              for fn in fns:
+                  if fn.lower().endswith(exts):
+                      p = os.path.join(dp, fn)
                       s = open(p, encoding='utf-8', errors='ignore').read()
-                      n = root_pat.sub('/radar-badr/', s)
-                      n = pat.sub('/radar-badr/', n)
+                      n = root.sub('/', pat.sub('/', s))
                       if n != s:
                           open(p, 'w', encoding='utf-8').write(n)
           PY
           ls -la
-      - name: Commit extracted files
+      - name: Commit published site
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
-          git diff --cached --quiet || git commit -m 'Publish simplified site with /radar-badr/ paths'
+          if git diff --cached --quiet; then echo 'Nothing to commit'; exit 0; fi
+          git commit -m 'Publish simplified site with root paths'
           git push
