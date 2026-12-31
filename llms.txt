@@ -4,7 +4,7 @@
 ## كتالوج منظم
 - [catalog.json](https://badersxc.github.io/radar-badr/catalog.json): منتجات (ASIN، ماركة، فئة، سعر وتاريخ فحصه) وأكواد خصم شخصية بشروطها ومناطقها.
 - [feed.xml](https://badersxc.github.io/radar-badr/feed.xml): خلاصة تسوق RSS للمنتجات نفسها؛ التوفر والحالة غير مذكورين فلا يُفترضان.
-- [catalog.csv](https://badersxc.github.io/radar-badr/catalog.csv): المنتجات نفسها بصيغة CSV مع تاريخ فحص السعر وصفحة المصدر.
+- [catalog.csv](https://badersxc.github.io/radar-badr/catalog.csv): المنتجات نفسها بصيغة CSV بعناوين قياسية فقط؛ تاريخ فحص السعر في الوصف وcustom_label_0.
 
 ## صفحات رئيسية
 - [الأكواد](https://badersxc.github.io/radar-badr/codes/)
