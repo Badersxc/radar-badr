@@ -11,35 +11,44 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Repair and prefix absolute paths with /radar-badr
+      - name: Strip subpath prefix for custom domain root
         run: |
+          printf 'radarbadr.top\n' > CNAME
           python3 - <<'PY'
           import os, re
-          pat = re.compile(r"(?<=[\"'\(])/(?!radar-badr/)(?=[A-Za-z0-9_-])")
-          root_pat = re.compile(r"(?<=[\"'])/(?=[\"'])")
-          arabic_pat = re.compile(r'/radar-badr/(?=[^\x00-\x7F])')
           repairs = [
+              ('https://radar-badr.pages.dev', 'https://radarbadr.top'),
+              ('https://badersxc.github.io/radar-badr', 'https://radarbadr.top'),
+              ('https://radarbadr.top/radar-badr/', 'https://radarbadr.top/'),
+              ('/radar-badr/radar-badr/', '/'),
+              ('/radar-badr/https://', 'https://'),
+              ('/radar-badr/http://', 'http://'),
+              ('href="/radar-badr"', 'href="/"'),
+              ("href='/radar-badr'", "href='/'"),
               ('"/radar-badr/>', '"/>'),
-              ("'/radar-badr/>", "'/ >".replace(' ', '')),
+              ("'/radar-badr/>", "'/>".replace('/>', '>')),
               ('/radar-badr/[', '/['),
               ('/radar-badr/(', '/('),
               (r'/radar-badr/assets\/app', r'/assets\/app'),
               ('%22/radar-badr/%3E', '/%3E'),
           ]
+          pat = re.compile(r"(?<=[\"'(\[\s])/radar-badr/(?=[A-Za-z0-9_-])")
+          root_pat = re.compile(r"(?<=[\"'])/radar-badr(?=[\"'])")
+          arabic_pat = re.compile(r'/radar-badr/(?=[^\x00-\x7F])')
           for root, dirs, files in os.walk('.'):
               dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
               for fn in files:
-                  ext = fn.rsplit('.', 1)[-1].lower()
-                  if ext in ('html', 'css', 'js', 'webmanifest'):
+                  ext = fn.rsplit('.', 1)[-1].lower() if '.' in fn else ''
+                  if ext in ('html', 'css', 'js', 'webmanifest', 'xml', 'txt', 'json'):
                       p = os.path.join(root, fn)
                       s = open(p, encoding='utf-8', errors='ignore').read()
                       t = s
                       for old, new in repairs:
                           t = t.replace(old, new)
-                      t = arabic_pat.sub('/', t)
-                      if ext in ('html', 'css', 'webmanifest'):
-                          t = root_pat.sub('/radar-badr/', t)
-                          t = pat.sub('/radar-badr/', t)
+                      if ext in ('html', 'css', 'webmanifest', 'js'):
+                          t = arabic_pat.sub('/', t)
+                          t = root_pat.sub('/', t)
+                          t = pat.sub('/', t)
                       if t != s:
                           open(p, 'w', encoding='utf-8').write(t)
                           print('fixed', p)
@@ -49,5 +58,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
-          git diff --cached --quiet || git commit -m 'Repair path prefixing and restore PWA/theme script'
+          git diff --cached --quiet || git commit -m 'Fix paths for radarbadr.top root'
           git push
