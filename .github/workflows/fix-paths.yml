@@ -23,6 +23,8 @@ jobs:
               ('/radar-badr/radar-badr/', '/'),
               ('/radar-badr/https://', 'https://'),
               ('/radar-badr/http://', 'http://'),
+              ('href="/radar-badr/"', 'href="/"'),
+              ("href='/radar-badr/'", "href='/'"),
               ('href="/radar-badr"', 'href="/"'),
               ("href='/radar-badr'", "href='/'"),
               ('"/radar-badr/>', '"/>'),
@@ -33,7 +35,7 @@ jobs:
               ('%22/radar-badr/%3E', '/%3E'),
           ]
           pat = re.compile(r"(?<=[\"'(\[\s])/radar-badr/(?=[A-Za-z0-9_-])")
-          root_pat = re.compile(r"(?<=[\"'])/radar-badr(?=[\"'])")
+          root_pat = re.compile(r"(?<=[\"'])/radar-badr/?(?=[\"'])")
           arabic_pat = re.compile(r'/radar-badr/(?=[^\x00-\x7F])')
           for root, dirs, files in os.walk('.'):
               dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
