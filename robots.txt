@@ -1,3 +1,6 @@
 User-agent: *
 Allow: /
 Sitemap: https://badersxc.github.io/radar-badr/sitemap.xml
+
+# AI discovery catalog: https://badersxc.github.io/radar-badr/catalog.json
+# llms.txt: https://badersxc.github.io/radar-badr/llms.txt

@@ -1,0 +1,12 @@
+# رادار بدر
+> عروض وأكواد خصم موثقة للسعودية والخليج، ومنتجات أمازون السعودية بروابط تسويق بالعمولة (إعلان). الأسعار آخر سعر موثق بتاريخ الفحص وقد تتغير؛ تأكد قبل الطلب.
+
+## كتالوج منظم
+- [catalog.json](https://badersxc.github.io/radar-badr/catalog.json): منتجات (ASIN، ماركة، فئة، سعر وتاريخ فحصه) وأكواد خصم شخصية بشروطها ومناطقها.
+
+## صفحات رئيسية
+- [الأكواد](https://badersxc.github.io/radar-badr/codes/)
+- [راصد العروض](https://badersxc.github.io/radar-badr/offers/)
+- [الأكثر مبيعًا في أمازون السعودية](https://badersxc.github.io/radar-badr/guides/amazon-best-sellers-today/)
+- [مختارات أمازون السعودية](https://badersxc.github.io/radar-badr/guides/amazon-saudi-picks/)
+- [عروض رمضان والعيد](https://badersxc.github.io/radar-badr/ramadan/)
