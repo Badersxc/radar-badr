@@ -1,760 +1,1270 @@
 {
-  "@context": "https://schema.org",
-  "@type": "DataCatalog",
-  "name": "كتالوج رادار بدر المنظم",
-  "description": "منتجات وأكواد موثقة من رادار بدر لاكتشاف المنتجات بالذكاء الاصطناعي. الأسعار والتوفر آخر تحقق حي من Amazon.sa بتاريخ 2027-01-02 وقد يتغيران؛ تأكد قبل الطلب. روابط أمازون تحمل وسم التسويق radarbadr-21 (إعلان).",
-  "url": "https://radarbadr.top/catalog.json",
-  "inLanguage": "ar-SA",
-  "dateModified": "2027-01-02",
-  "publisher": {
-    "@type": "Organization",
-    "name": "رادار بدر",
-    "url": "https://radarbadr.top/"
+ "@context": "https://schema.org",
+ "@type": "DataCatalog",
+ "name": "كتالوج رادار بدر المنظم",
+ "description": "منتجات وأكواد موثقة من رادار بدر لاكتشاف المنتجات بالذكاء الاصطناعي. الأسعار والتوفر آخر تحقق حي من Amazon.sa بتاريخ 2027-01-02 وقد يتغيران؛ تأكد قبل الطلب. روابط أمازون تحمل وسم التسويق radarbadr-21 (إعلان).",
+ "url": "https://radarbadr.top/catalog.json",
+ "inLanguage": "ar-SA",
+ "dateModified": "2027-01-02",
+ "publisher": {
+  "@type": "Organization",
+  "name": "رادار بدر",
+  "url": "https://radarbadr.top/"
+ },
+ "products": [
+  {
+   "@type": "Product",
+   "name": "حقيبة GUESS Noelle Tote النسائية",
+   "description": "حقيبة واسعة عملية للدوام والطلعات.",
+   "category": "أزياء",
+   "brand": {
+    "@type": "Brand",
+    "name": "GUESS"
+   },
+   "sku": "B0F7LT7556",
+   "mpn": "B0F7LT7556",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0F7LT7556"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2026-12-31"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0F7LT7556?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 352.2,
+    "priceValidUntil": "2026-12-31",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "condition": "new",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2026-12-31"
+   },
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2026-12-31",
+   "image": "https://m.media-amazon.com/images/I/71nR7fYtKTL._AC_UY300_.jpg",
+   "availability": "in_stock",
+   "condition": "new"
   },
-  "products": [
+  {
+   "@type": "Product",
+   "name": "ماسكارا L'Oréal Paris Volume Million Lashes Panorama السوداء",
+   "description": "من الأكثر مبيعًا في الماسكارا بأمازون السعودية.",
+   "category": "جمال",
+   "brand": {
+    "@type": "Brand",
+    "name": "L'Oréal Paris"
+   },
+   "sku": "B0CJ5GW8RY",
+   "mpn": "B0CJ5GW8RY",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
     {
-      "@type": "Product",
-      "name": "حقيبة GUESS Noelle Tote النسائية",
-      "description": "حقيبة واسعة عملية للدوام والطلعات.",
-      "category": "أزياء",
-      "brand": {
-        "@type": "Brand",
-        "name": "GUESS"
-      },
-      "sku": "B0F7LT7556",
-      "mpn": "B0F7LT7556",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B0F7LT7556"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-31"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B0F7LT7556?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 352.2,
-        "priceValidUntil": "2026-12-31",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2026-12-31"
-      },
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-31",
-      "image": "https://m.media-amazon.com/images/I/71nR7fYtKTL._AC_UY300_.jpg",
-      "availability": "in_stock",
-      "condition": "new"
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0CJ5GW8RY"
     },
     {
-      "@type": "Product",
-      "name": "ماسكارا L'Oréal Paris Volume Million Lashes Panorama السوداء",
-      "description": "من الأكثر مبيعًا في الماسكارا بأمازون السعودية.",
-      "category": "جمال",
-      "brand": {
-        "@type": "Brand",
-        "name": "L'Oréal Paris"
-      },
-      "sku": "B0CJ5GW8RY",
-      "mpn": "B0CJ5GW8RY",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B0CJ5GW8RY"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-31"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B0CJ5GW8RY?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 27.3,
-        "priceValidUntil": "2026-12-31",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2026-12-31"
-      },
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-31",
-      "image": "https://m.media-amazon.com/images/I/51Y9YcX3J9L._AC_SX569_.jpg",
-      "availability": "in_stock",
-      "condition": "new"
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2026-12-31"
     },
     {
-      "@type": "Product",
-      "name": "كريم QV المرطب 500غ بمضخة",
-      "description": "حجم عائلي خالٍ من العطور للبشرة الجافة إلى شديدة الجفاف والحساسة.",
-      "category": "صحة وعناية",
-      "brand": {
-        "@type": "Brand",
-        "name": "QV"
-      },
-      "sku": "B01AVQUFUW",
-      "mpn": "B01AVQUFUW",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B01AVQUFUW"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-31"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B01AVQUFUW?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 69.99,
-        "priceValidUntil": "2026-12-31",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2026-12-31"
-      },
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-31",
-      "image": "https://m.media-amazon.com/images/I/51Q1NfxY7QL._AC_SX679_.jpg",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "أكياس تخزين Amazon Basics بالتفريغ الهوائي 12 قطعة",
-      "description": "مقاسات مختلطة مع مضخة يدوية لتوفير مساحة الملابس والمفروشات قبل رمضان.",
-      "category": "منزل",
-      "brand": {
-        "@type": "Brand",
-        "name": "Amazon Basics"
-      },
-      "sku": "B07RSCK4XS",
-      "mpn": "B07RSCK4XS",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B07RSCK4XS"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-31"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B07RSCK4XS?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 67.64,
-        "priceValidUntil": "2026-12-31",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2026-12-31"
-      },
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-31",
-      "image": "https://m.media-amazon.com/images/I/81rK2F4qXLL._AC_SX679_.jpg",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "قارورة Owala FreeSip المعزولة 24 أونصة",
-      "description": "ستانلس معزول بفتحة شرب FreeSip، مناسبة للدوام والرياضة والمشاوير.",
-      "category": "صحة ورياضة",
-      "brand": {
-        "@type": "Brand",
-        "name": "Owala"
-      },
-      "sku": "B0C59BYVTQ",
-      "mpn": "B0C59BYVTQ",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B0C59BYVTQ"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-31"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B0C59BYVTQ?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 161.99,
-        "priceValidUntil": "2026-12-31",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2026-12-31"
-      },
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2026-12-31",
-      "image": "https://m.media-amazon.com/images/I/41n1P2zO5pL._AC_SX679_.jpg",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "حفاضات سانيتا بامبي مقاس 3 — 136 حفاضة",
-      "description": "عبوة سوبر بوكس لوزن 6–11 كجم، من الأكثر طلبًا للأمهات.",
-      "category": "أمهات وأطفال",
-      "brand": {
-        "@type": "Brand",
-        "name": "Sanita Bambi"
-      },
-      "sku": "B07FPFK993",
-      "mpn": "B07FPFK993",
-      "url": "https://radarbadr.top/guides/amazon-best-sellers-today/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B07FPFK993"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-31"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B07FPFK993?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 88.95,
-        "priceValidUntil": "2026-12-31",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2026-12-31"
-      },
-      "image": "https://m.media-amazon.com/images/I/81sX9dLkZJL._AC_SX679_.jpg",
-      "sourcePage": "https://radarbadr.top/guides/amazon-best-sellers-today/",
-      "priceCheckedAt": "2026-12-31",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "ماوس Logitech G PRO X SUPERLIGHT 2",
-      "description": "سعر ظاهر في راصد العروض 444 ر.س بدل 749 ر.س؛ تأكد من السعر قبل الطلب.",
-      "category": "إلكترونيات",
-      "brand": {
-        "@type": "Brand",
-        "name": "Logitech"
-      },
-      "sku": "B07W5JKP66",
-      "mpn": "B07W5JKP66",
-      "url": "https://radarbadr.top/offers/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B07W5JKP66"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-31"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B07W5JKP66?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 444.0,
-        "priceValidUntil": "2026-12-31",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2026-12-31"
-      },
-      "sourcePage": "https://radarbadr.top/offers/",
-      "priceCheckedAt": "2026-12-31",
-      "image": "https://m.media-amazon.com/images/I/41Tp3C2IdPL._AC_SX679_.jpg",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "توصيلة Belkin 8 منافذ طاقة مع USB-C وUSB-A وسلك 2 متر",
-      "description": "8 منافذ طاقة، منفذ USB-C ومنفذ USB-A، سلك 2 متر، حماية من اندفاع التيار 900 جول، بلا كود. السعر 99 ر.س بدل 181.74 ر.س عند الفحص والبائع Amazon.sa.",
-      "category": "إلكترونيات",
-      "brand": {
-        "@type": "Brand",
-        "name": "Belkin"
-      },
-      "sku": "B0C9TC7VYW",
-      "mpn": "B0C9TC7VYW",
-      "url": "https://radarbadr.top/offers/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B0C9TC7VYW"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2026-12-31"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B0C9TC7VYW?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 99.0,
-        "priceValidUntil": "2026-12-31",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2026-12-31"
-      },
-      "sourcePage": "https://radarbadr.top/offers/",
-      "priceCheckedAt": "2026-12-31",
-      "image": "https://m.media-amazon.com/images/I/61JjVRFHHhL._AC_SX679_.jpg",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "مناديل ووتر وايبس للأطفال 240 منديلًا",
-      "description": "مناديل مائية لطيفة لبشرة الأطفال الحساسة، عبوة كبيرة عملية للأمهات.",
-      "brand": {
-        "@type": "Brand",
-        "name": "WaterWipes"
-      },
-      "sku": "B08ZMYG9RC",
-      "mpn": "B08ZMYG9RC",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B08ZMYG9RC"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2027-01-02"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B08ZMYG9RC?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 49.99,
-        "priceValidUntil": "2027-01-02",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2027-01-02",
-        "condition": "new"
-      },
-      "image": "https://m.media-amazon.com/images/I/81EL3EM9ziL._AC_SX679_.jpg",
-      "category": "أمهات وأطفال",
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2027-01-02",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "كريم بيبانثين المرطب 30غ",
-      "description": "مرطب يومي للبشرة الجافة والمتشققة بحجم عملي للحقيبة.",
-      "brand": {
-        "@type": "Brand",
-        "name": "Bepanthen"
-      },
-      "sku": "B014MI77YC",
-      "mpn": "B014MI77YC",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B014MI77YC"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2027-01-02"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B014MI77YC?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 11,
-        "priceValidUntil": "2027-01-02",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2027-01-02",
-        "condition": "new"
-      },
-      "image": "https://m.media-amazon.com/images/I/61-CbRxLAlL._AC_SX679_.jpg",
-      "category": "صحة وعناية",
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2027-01-02",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "كريم سيرافي المرطب 50مل",
-      "description": "مرطب للوجه والجسم بالسيراميد وحمض الهيالورونيك.",
-      "brand": {
-        "@type": "Brand",
-        "name": "CeraVe"
-      },
-      "sku": "B07CH8F17Q",
-      "mpn": "B07CH8F17Q",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B07CH8F17Q"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2027-01-02"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B07CH8F17Q?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 18.37,
-        "priceValidUntil": "2027-01-02",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2027-01-02",
-        "condition": "new"
-      },
-      "image": "https://m.media-amazon.com/images/I/613VVUPN7uL._AC_SX679_.jpg",
-      "category": "صحة وعناية",
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2027-01-02",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "غسول سيتافيل اللطيف 236مل",
-      "description": "غسول لطيف للبشرة الحساسة للوجه والجسم.",
-      "brand": {
-        "@type": "Brand",
-        "name": "Cetaphil"
-      },
-      "sku": "B09ZFCJ963",
-      "mpn": "B09ZFCJ963",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B09ZFCJ963"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2027-01-02"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B09ZFCJ963?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 39.99,
-        "priceValidUntil": "2027-01-02",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2027-01-02",
-        "condition": "new"
-      },
-      "image": "https://m.media-amazon.com/images/I/61tEN2yzbUL._AC_SX679_.jpg",
-      "category": "صحة وعناية",
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2027-01-02",
-      "availability": "in_stock",
-      "condition": "new"
-    },
-    {
-      "@type": "Product",
-      "name": "قلاية فيليبس الهوائية 7.2 لتر",
-      "description": "سعة عائلية كبيرة لتحضير وجبات رمضان والعيد بزيت أقل.",
-      "brand": {
-        "@type": "Brand",
-        "name": "Philips"
-      },
-      "sku": "B0BYF8QY86",
-      "mpn": "B0BYF8QY86",
-      "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "ASIN",
-          "value": "B0BYF8QY86"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceCheckedAt",
-          "value": "2027-01-02"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "priceNote",
-          "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.sa/dp/B0BYF8QY86?tag=radarbadr-21",
-        "priceCurrency": "SAR",
-        "price": 639,
-        "priceValidUntil": "2027-01-02",
-        "seller": {
-          "@type": "Organization",
-          "name": "Amazon.sa"
-        },
-        "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "validFrom": "2027-01-02",
-        "condition": "new"
-      },
-      "image": "https://m.media-amazon.com/images/I/71KWf5hacFL._AC_SX679_.jpg",
-      "category": "منزل ومطبخ",
-      "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
-      "priceCheckedAt": "2027-01-02",
-      "availability": "in_stock",
-      "condition": "new"
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
     }
-  ],
-  "discountCodes": [
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0CJ5GW8RY?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 27.3,
+    "priceValidUntil": "2026-12-31",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "condition": "new",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2026-12-31"
+   },
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2026-12-31",
+   "image": "https://m.media-amazon.com/images/I/51Y9YcX3J9L._AC_SX569_.jpg",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "كريم QV المرطب 500غ بمضخة",
+   "description": "حجم عائلي خالٍ من العطور للبشرة الجافة إلى شديدة الجفاف والحساسة.",
+   "category": "صحة وعناية",
+   "brand": {
+    "@type": "Brand",
+    "name": "QV"
+   },
+   "sku": "B01AVQUFUW",
+   "mpn": "B01AVQUFUW",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
     {
-      "store": "noon",
-      "code": "RADARSA",
-      "benefit": "خصم إضافي 10% حتى 35 ر.س",
-      "benefitType": "خصم إضافي",
-      "areaServed": "السعودية",
-      "validThrough": "2027-04-30",
-      "url": "https://radarbadr.top/codes/noon/",
-      "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B01AVQUFUW"
     },
     {
-      "store": "Temu",
-      "code": "rff591285",
-      "benefit": "خصم 30% لمستخدمي تطبيق Temu الجدد على طلب يزيد عن 80 ر.س حتى 100 ر.س، وقد يحصل المؤهل على حزمة كوبونات 400 ر.س",
-      "benefitType": "خصم للمستخدمين الجدد",
-      "areaServed": "88 دولة",
-      "validThrough": null,
-      "url": "https://radarbadr.top/codes/temu/",
-      "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2026-12-31"
     },
     {
-      "store": "Mumzworld",
-      "code": "ONLY26",
-      "benefit": "خصم 10% حتى 40 ر.س",
-      "benefitType": "خصم",
-      "areaServed": "دول الخليج",
-      "validThrough": null,
-      "url": "https://radarbadr.top/codes/mumzworld/",
-      "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
-    },
-    {
-      "store": "Namshi",
-      "code": "NMS237",
-      "benefit": "كاش باك 5% (ليس خصمًا فوريًا)",
-      "benefitType": "كاش باك",
-      "areaServed": "السعودية والإمارات",
-      "validThrough": null,
-      "url": "https://radarbadr.top/codes/namshi/",
-      "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
-    },
-    {
-      "store": "Vogacloset",
-      "code": "JPQ",
-      "benefit": "خصم حتى 20% + كاش باك 10%",
-      "benefitType": "خصم وكاش باك",
-      "areaServed": "السعودية والخليج والأردن والعراق",
-      "validThrough": null,
-      "url": "https://radarbadr.top/codes/vogacloset/",
-      "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
-    },
-    {
-      "store": "Go Sport",
-      "code": "GS10",
-      "benefit": "خصم 10% على الموقع باستثناء التقنية والدراجات والتغذية والمعدات",
-      "benefitType": "خصم",
-      "areaServed": "السعودية والإمارات",
-      "validThrough": null,
-      "url": "https://radarbadr.top/codes/go-sport/",
-      "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
-    },
-    {
-      "store": "H&M",
-      "code": "D0Z5",
-      "benefit": "خصم 5% على جميع المنتجات",
-      "benefitType": "خصم",
-      "areaServed": "البحرين والكويت والسعودية والإمارات",
-      "validThrough": null,
-      "url": "https://radarbadr.top/codes/hm/",
-      "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
     }
-  ],
-  "pages": {
-    "home": "https://radarbadr.top/",
-    "codes": "https://radarbadr.top/codes/",
-    "offers": "https://radarbadr.top/offers/",
-    "amazonBestSellers": "https://radarbadr.top/guides/amazon-best-sellers-today/",
-    "amazonPicks": "https://radarbadr.top/guides/amazon-saudi-picks/",
-    "ramadan": "https://radarbadr.top/ramadan/",
-    "store": "https://radarbadr.top/store/"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B01AVQUFUW?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 69.99,
+    "priceValidUntil": "2026-12-31",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "condition": "new",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2026-12-31"
+   },
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2026-12-31",
+   "image": "https://m.media-amazon.com/images/I/51Q1NfxY7QL._AC_SX679_.jpg",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "أكياس تخزين Amazon Basics بالتفريغ الهوائي 12 قطعة",
+   "description": "مقاسات مختلطة مع مضخة يدوية لتوفير مساحة الملابس والمفروشات قبل رمضان.",
+   "category": "منزل",
+   "brand": {
+    "@type": "Brand",
+    "name": "Amazon Basics"
+   },
+   "sku": "B07RSCK4XS",
+   "mpn": "B07RSCK4XS",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B07RSCK4XS"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2026-12-31"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B07RSCK4XS?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 67.64,
+    "priceValidUntil": "2026-12-31",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "condition": "new",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2026-12-31"
+   },
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2026-12-31",
+   "image": "https://m.media-amazon.com/images/I/81rK2F4qXLL._AC_SX679_.jpg",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "قارورة Owala FreeSip المعزولة 24 أونصة",
+   "description": "ستانلس معزول بفتحة شرب FreeSip، مناسبة للدوام والرياضة والمشاوير.",
+   "category": "صحة ورياضة",
+   "brand": {
+    "@type": "Brand",
+    "name": "Owala"
+   },
+   "sku": "B0C59BYVTQ",
+   "mpn": "B0C59BYVTQ",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0C59BYVTQ"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2026-12-31"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0C59BYVTQ?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 161.99,
+    "priceValidUntil": "2026-12-31",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "condition": "new",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2026-12-31"
+   },
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2026-12-31",
+   "image": "https://m.media-amazon.com/images/I/41n1P2zO5pL._AC_SX679_.jpg",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "حفاضات سانيتا بامبي مقاس 3 — 136 حفاضة",
+   "description": "عبوة سوبر بوكس لوزن 6–11 كجم، من الأكثر طلبًا للأمهات.",
+   "category": "أمهات وأطفال",
+   "brand": {
+    "@type": "Brand",
+    "name": "Sanita Bambi"
+   },
+   "sku": "B07FPFK993",
+   "mpn": "B07FPFK993",
+   "url": "https://radarbadr.top/guides/amazon-best-sellers-today/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B07FPFK993"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2026-12-31"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B07FPFK993?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 88.95,
+    "priceValidUntil": "2026-12-31",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "condition": "new",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2026-12-31"
+   },
+   "image": "https://m.media-amazon.com/images/I/81sX9dLkZJL._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-best-sellers-today/",
+   "priceCheckedAt": "2026-12-31",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "ماوس Logitech G PRO X SUPERLIGHT 2",
+   "description": "سعر ظاهر في راصد العروض 444 ر.س بدل 749 ر.س؛ تأكد من السعر قبل الطلب.",
+   "category": "إلكترونيات",
+   "brand": {
+    "@type": "Brand",
+    "name": "Logitech"
+   },
+   "sku": "B07W5JKP66",
+   "mpn": "B07W5JKP66",
+   "url": "https://radarbadr.top/offers/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B07W5JKP66"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2026-12-31"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B07W5JKP66?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 444.0,
+    "priceValidUntil": "2026-12-31",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "condition": "new",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2026-12-31"
+   },
+   "sourcePage": "https://radarbadr.top/offers/",
+   "priceCheckedAt": "2026-12-31",
+   "image": "https://m.media-amazon.com/images/I/41Tp3C2IdPL._AC_SX679_.jpg",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "توصيلة Belkin 8 منافذ طاقة مع USB-C وUSB-A وسلك 2 متر",
+   "description": "8 منافذ طاقة، منفذ USB-C ومنفذ USB-A، سلك 2 متر، حماية من اندفاع التيار 900 جول، بلا كود. السعر 99 ر.س بدل 181.74 ر.س عند الفحص والبائع Amazon.sa.",
+   "category": "إلكترونيات",
+   "brand": {
+    "@type": "Brand",
+    "name": "Belkin"
+   },
+   "sku": "B0C9TC7VYW",
+   "mpn": "B0C9TC7VYW",
+   "url": "https://radarbadr.top/offers/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0C9TC7VYW"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2026-12-31"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0C9TC7VYW?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 99.0,
+    "priceValidUntil": "2026-12-31",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "condition": "new",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2026-12-31"
+   },
+   "sourcePage": "https://radarbadr.top/offers/",
+   "priceCheckedAt": "2026-12-31",
+   "image": "https://m.media-amazon.com/images/I/61JjVRFHHhL._AC_SX679_.jpg",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "مناديل ووتر وايبس للأطفال 240 منديلًا",
+   "description": "مناديل مائية لطيفة لبشرة الأطفال الحساسة، عبوة كبيرة عملية للأمهات.",
+   "brand": {
+    "@type": "Brand",
+    "name": "WaterWipes"
+   },
+   "sku": "B08ZMYG9RC",
+   "mpn": "B08ZMYG9RC",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B08ZMYG9RC"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B08ZMYG9RC?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 49.99,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/81EL3EM9ziL._AC_SX679_.jpg",
+   "category": "أمهات وأطفال",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "كريم بيبانثين المرطب 30غ",
+   "description": "مرطب يومي للبشرة الجافة والمتشققة بحجم عملي للحقيبة.",
+   "brand": {
+    "@type": "Brand",
+    "name": "Bepanthen"
+   },
+   "sku": "B014MI77YC",
+   "mpn": "B014MI77YC",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B014MI77YC"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B014MI77YC?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 11,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/61-CbRxLAlL._AC_SX679_.jpg",
+   "category": "صحة وعناية",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "كريم سيرافي المرطب 50مل",
+   "description": "مرطب للوجه والجسم بالسيراميد وحمض الهيالورونيك.",
+   "brand": {
+    "@type": "Brand",
+    "name": "CeraVe"
+   },
+   "sku": "B07CH8F17Q",
+   "mpn": "B07CH8F17Q",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B07CH8F17Q"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B07CH8F17Q?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 18.37,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/613VVUPN7uL._AC_SX679_.jpg",
+   "category": "صحة وعناية",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "غسول سيتافيل اللطيف 236مل",
+   "description": "غسول لطيف للبشرة الحساسة للوجه والجسم.",
+   "brand": {
+    "@type": "Brand",
+    "name": "Cetaphil"
+   },
+   "sku": "B09ZFCJ963",
+   "mpn": "B09ZFCJ963",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B09ZFCJ963"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B09ZFCJ963?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 39.99,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/61tEN2yzbUL._AC_SX679_.jpg",
+   "category": "صحة وعناية",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "قلاية فيليبس الهوائية 7.2 لتر",
+   "description": "سعة عائلية كبيرة لتحضير وجبات رمضان والعيد بزيت أقل.",
+   "brand": {
+    "@type": "Brand",
+    "name": "Philips"
+   },
+   "sku": "B0BYF8QY86",
+   "mpn": "B0BYF8QY86",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0BYF8QY86"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0BYF8QY86?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 639,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/71KWf5hacFL._AC_SX679_.jpg",
+   "category": "منزل ومطبخ",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "عباية مطرزة مع حجاب متناسق",
+   "description": "عباية سوداء بأكمام طويلة مطرزة مع حجاب متناسق، تغطية كاملة. راجعي المقاس واللون قبل الاختيار.",
+   "category": "أزياء",
+   "brand": {
+    "@type": "Brand",
+    "name": "styleville.in"
+   },
+   "sku": "B0F66387Q6",
+   "mpn": "B0F66387Q6",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0F66387Q6"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0F66387Q6?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 128.26,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/41W9z846YWL._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "ليقنز يوجا نسائي واسع بخصر مرتفع",
+   "description": "ليقنز ناعم بخصر مرتفع وقصة واسعة لإطلالة رياضية أو يومية مريحة. راجعي جدول المقاسات.",
+   "category": "أزياء",
+   "sku": "B0FG6Z8NXG",
+   "mpn": "B0FG6Z8NXG",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0FG6Z8NXG"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0FG6Z8NXG?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 31.74,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/71tB0rGQpML._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new",
+   "brand": {
+    "@type": "Brand",
+    "name": ""
+   }
+  },
+  {
+   "@type": "Product",
+   "name": "واقي شمس يوسيرن Oil Control SPF 50+ ‏50مل",
+   "description": "جل كريم واقٍ للوجه للبشرة الدهنية والمعرضة للشوائب. تحققي من ملاءمته لبشرتك واتبعي تعليمات العبوة.",
+   "category": "جمال",
+   "brand": {
+    "@type": "Brand",
+    "name": "Eucerin"
+   },
+   "sku": "B07MW1NPXJ",
+   "mpn": "B07MW1NPXJ",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B07MW1NPXJ"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B07MW1NPXJ?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 46.84,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/61Xo4L47YrL._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "فرشاة ريفلون One-Step Plus لتصفيف الشعر",
+   "description": "مجفف ومصفف بأداة واحدة برأس قابل للفصل وأربع درجات حرارة. اختاري الإعداد المناسب لشعرك.",
+   "category": "جمال",
+   "brand": {
+    "@type": "Brand",
+    "name": "Revlon"
+   },
+   "sku": "B0B1V2J84S",
+   "mpn": "B0B1V2J84S",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0B1V2J84S"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0B1V2J84S?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 202.18,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/61yGdE7z1fL._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "فرشاة أورال-بي Vitality 100 الكهربائية",
+   "description": "فرشاة قابلة للشحن برأس دائري ومؤقت مدمج لدقيقتين للعناية اليومية.",
+   "category": "صحة وعناية",
+   "brand": {
+    "@type": "Brand",
+    "name": "Oral-B"
+   },
+   "sku": "B08GQHRN8H",
+   "mpn": "B08GQHRN8H",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B08GQHRN8H"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B08GQHRN8H?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 77.28,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/71M-LiW-3nL._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "جهاز COSLUS C20 لتنظيف الأسنان بالماء",
+   "description": "جهاز لاسلكي بخزان 300 مل وأوضاع وفوهات متعددة للعناية اليومية بالفم.",
+   "category": "صحة وعناية",
+   "brand": {
+    "@type": "Brand",
+    "name": "COSLUS"
+   },
+   "sku": "B0DSVZBPBQ",
+   "mpn": "B0DSVZBPBQ",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0DSVZBPBQ"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0DSVZBPBQ?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 99.99,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/71knsjicEkL._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "منظم REALINN تحت الحوض بطبقتين",
+   "description": "منظم خزانة قابل للسحب بطبقتين وسلة سفلية منزلقة. قِس المساحة حول الأنابيب قبل الاختيار.",
+   "category": "منزل",
+   "brand": {
+    "@type": "Brand",
+    "name": "REALINN"
+   },
+   "sku": "B0B6TK767D",
+   "mpn": "B0B6TK767D",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0B6TK767D"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0B6TK767D?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 245.37,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/71E6+Wv9S-L._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "قطاعة ومفرمة Nutricook بوعاء زجاجي 1.2 لتر",
+   "description": "قطاعة متعددة الأغراض 500 واط بشفرات قابلة للفك لتحضير مكونات المطبخ اليومية.",
+   "category": "منزل ومطبخ",
+   "brand": {
+    "@type": "Brand",
+    "name": "Nutricook"
+   },
+   "sku": "B0DN1V3PHF",
+   "mpn": "B0DN1V3PHF",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0DN1V3PHF"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0DN1V3PHF?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 97,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/71efVx59p0L._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "حقيبة ظهر XICEN لحفاضات الأطفال",
+   "description": "حقيبة بجيوب متعددة ووسادة تغيير مرفقة لترتيب مستلزمات الطفل أثناء الخروج.",
+   "category": "أمهات وأطفال",
+   "brand": {
+    "@type": "Brand",
+    "name": "XICEN"
+   },
+   "sku": "B0GDXHRFFY",
+   "mpn": "B0GDXHRFFY",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0GDXHRFFY"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0GDXHRFFY?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 72,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/61Ny8frZaHL._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
+  },
+  {
+   "@type": "Product",
+   "name": "منظم عربة أطفال Accmor مع حاملات أكواب",
+   "description": "منظم بأقسام داخلية وحاملين للأكواب وجيب صغير قابل للفصل. تحققي من ملاءمته لعربتك.",
+   "category": "أمهات وأطفال",
+   "brand": {
+    "@type": "Brand",
+    "name": "Accmor"
+   },
+   "sku": "B0CPDDN66V",
+   "mpn": "B0CPDDN66V",
+   "url": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "ASIN",
+     "value": "B0CPDDN66V"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceCheckedAt",
+     "value": "2027-01-02"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "priceNote",
+     "value": "آخر سعر موثق عند الفحص، وقد يتغير؛ تأكد قبل الطلب"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.amazon.sa/dp/B0CPDDN66V?tag=radarbadr-21",
+    "priceCurrency": "SAR",
+    "price": 108,
+    "priceValidUntil": "2027-01-02",
+    "seller": {
+     "@type": "Organization",
+     "name": "Amazon.sa"
+    },
+    "description": "رابط تسويق بالعمولة — إعلان",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "validFrom": "2027-01-02",
+    "condition": "new"
+   },
+   "image": "https://m.media-amazon.com/images/I/71UTmZPSwYL._AC_SX679_.jpg",
+   "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
+   "priceCheckedAt": "2027-01-02",
+   "availability": "in_stock",
+   "condition": "new"
   }
+ ],
+ "discountCodes": [
+  {
+   "store": "noon",
+   "code": "RADARSA",
+   "benefit": "خصم إضافي 10% حتى 35 ر.س",
+   "benefitType": "خصم إضافي",
+   "areaServed": "السعودية",
+   "validThrough": "2027-04-30",
+   "url": "https://radarbadr.top/codes/noon/",
+   "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+  },
+  {
+   "store": "Temu",
+   "code": "rff591285",
+   "benefit": "خصم 30% لمستخدمي تطبيق Temu الجدد على طلب يزيد عن 80 ر.س حتى 100 ر.س، وقد يحصل المؤهل على حزمة كوبونات 400 ر.س",
+   "benefitType": "خصم للمستخدمين الجدد",
+   "areaServed": "88 دولة",
+   "validThrough": null,
+   "url": "https://radarbadr.top/codes/temu/",
+   "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+  },
+  {
+   "store": "Mumzworld",
+   "code": "ONLY26",
+   "benefit": "خصم 10% حتى 40 ر.س",
+   "benefitType": "خصم",
+   "areaServed": "دول الخليج",
+   "validThrough": null,
+   "url": "https://radarbadr.top/codes/mumzworld/",
+   "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+  },
+  {
+   "store": "Namshi",
+   "code": "NMS237",
+   "benefit": "كاش باك 5% (ليس خصمًا فوريًا)",
+   "benefitType": "كاش باك",
+   "areaServed": "السعودية والإمارات",
+   "validThrough": null,
+   "url": "https://radarbadr.top/codes/namshi/",
+   "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+  },
+  {
+   "store": "Vogacloset",
+   "code": "JPQ",
+   "benefit": "خصم حتى 20% + كاش باك 10%",
+   "benefitType": "خصم وكاش باك",
+   "areaServed": "السعودية والخليج والأردن والعراق",
+   "validThrough": null,
+   "url": "https://radarbadr.top/codes/vogacloset/",
+   "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+  },
+  {
+   "store": "Go Sport",
+   "code": "GS10",
+   "benefit": "خصم 10% على الموقع باستثناء التقنية والدراجات والتغذية والمعدات",
+   "benefitType": "خصم",
+   "areaServed": "السعودية والإمارات",
+   "validThrough": null,
+   "url": "https://radarbadr.top/codes/go-sport/",
+   "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+  },
+  {
+   "store": "H&M",
+   "code": "D0Z5",
+   "benefit": "خصم 5% على جميع المنتجات",
+   "benefitType": "خصم",
+   "areaServed": "البحرين والكويت والسعودية والإمارات",
+   "validThrough": null,
+   "url": "https://radarbadr.top/codes/hm/",
+   "disclosure": "إعلان — كود تسويقي شخصي لرادار بدر"
+  }
+ ],
+ "pages": {
+  "home": "https://radarbadr.top/",
+  "codes": "https://radarbadr.top/codes/",
+  "offers": "https://radarbadr.top/offers/",
+  "amazonBestSellers": "https://radarbadr.top/guides/amazon-best-sellers-today/",
+  "amazonPicks": "https://radarbadr.top/guides/amazon-saudi-picks/",
+  "ramadan": "https://radarbadr.top/ramadan/",
+  "store": "https://radarbadr.top/store/"
+ }
 }
