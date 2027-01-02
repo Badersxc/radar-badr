@@ -52,9 +52,10 @@
           "name": "Amazon.sa"
         },
         "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "in_stock",
+        "availability": "https://schema.org/InStock",
         "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "validFrom": "2026-12-31"
       },
       "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
@@ -102,9 +103,10 @@
           "name": "Amazon.sa"
         },
         "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "in_stock",
+        "availability": "https://schema.org/InStock",
         "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "validFrom": "2026-12-31"
       },
       "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
@@ -152,9 +154,10 @@
           "name": "Amazon.sa"
         },
         "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "in_stock",
+        "availability": "https://schema.org/InStock",
         "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "validFrom": "2026-12-31"
       },
       "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
@@ -202,9 +205,10 @@
           "name": "Amazon.sa"
         },
         "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "in_stock",
+        "availability": "https://schema.org/InStock",
         "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "validFrom": "2026-12-31"
       },
       "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
@@ -252,9 +256,10 @@
           "name": "Amazon.sa"
         },
         "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "in_stock",
+        "availability": "https://schema.org/InStock",
         "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "validFrom": "2026-12-31"
       },
       "sourcePage": "https://radarbadr.top/guides/amazon-saudi-picks/",
       "priceCheckedAt": "2026-12-31",
@@ -302,9 +307,10 @@
           "name": "Amazon.sa"
         },
         "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "in_stock",
+        "availability": "https://schema.org/InStock",
         "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "validFrom": "2026-12-31"
       },
       "image": "https://m.media-amazon.com/images/I/81sX9dLkZJL._AC_SX679_.jpg",
       "sourcePage": "https://radarbadr.top/guides/amazon-best-sellers-today/",
@@ -352,9 +358,10 @@
           "name": "Amazon.sa"
         },
         "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "in_stock",
+        "availability": "https://schema.org/InStock",
         "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "validFrom": "2026-12-31"
       },
       "sourcePage": "https://radarbadr.top/offers/",
       "priceCheckedAt": "2026-12-31",
@@ -402,9 +409,10 @@
           "name": "Amazon.sa"
         },
         "description": "رابط تسويق بالعمولة — إعلان",
-        "availability": "in_stock",
+        "availability": "https://schema.org/InStock",
         "condition": "new",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "validFrom": "2026-12-31"
       },
       "sourcePage": "https://radarbadr.top/offers/",
       "priceCheckedAt": "2026-12-31",
